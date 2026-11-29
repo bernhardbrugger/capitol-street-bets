@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-10-29",
+        "date": "2026-10-30",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-05",
-        "member": 101.2389,
-        "spy": 95.274
+        "date": "2026-11-06",
+        "member": 106.377,
+        "spy": 97.2966
       },
       {
-        "date": "2026-11-12",
-        "member": 99.0909,
-        "spy": 98.4091
+        "date": "2026-11-13",
+        "member": 102.8078,
+        "spy": 99.8214
       },
       {
-        "date": "2026-11-19",
-        "member": 89.9724,
-        "spy": 93.0475
+        "date": "2026-11-20",
+        "member": 89.4119,
+        "spy": 91.2785
       },
       {
         "date": "2026-11-27",
-        "member": 96.2267,
-        "spy": 94.6657
+        "member": 99.9862,
+        "spy": 96.3743
       }
     ],
     "90d": [
@@ -57694,13 +57694,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.037733,
-      "alpha": 0.01561,
-      "benchmark": -0.053343,
-      "copycat_return": -0.037392,
-      "copycat_alpha": 0.014496,
+      "return": -0.000138,
+      "alpha": 0.036119,
+      "benchmark": -0.036257,
+      "copycat_return": 8.1e-05,
+      "copycat_alpha": 0.035376,
       "trades": 0,
-      "avg_hold_days": 179.6,
+      "avg_hold_days": 180.6,
       "avg_filing_lag": 28.3,
       "late_filings": 0,
       "filings": 3,
@@ -57709,11 +57709,6 @@
           "id": "beat_the_market",
           "name": "Beat the Market",
           "blurb": "Positive alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         },
         {
           "id": "punctual_pro",
@@ -57728,19 +57723,19 @@
       "uncopyable": 5
     },
     "90d": {
-      "rank": 17,
-      "previous_rank": 18,
+      "rank": 16,
+      "previous_rank": 17,
       "rank_change": 1,
-      "streak": 1,
+      "streak": 2,
       "on_fire": false,
       "benched": false,
-      "return": -0.15391,
-      "alpha": -0.105893,
-      "benchmark": -0.048017,
-      "copycat_return": -0.159598,
-      "copycat_alpha": -0.110274,
+      "return": -0.148562,
+      "alpha": -0.103239,
+      "benchmark": -0.045322,
+      "copycat_return": -0.153381,
+      "copycat_alpha": -0.106761,
       "trades": 11,
-      "avg_hold_days": 131.8,
+      "avg_hold_days": 132.4,
       "avg_filing_lag": 27.3,
       "late_filings": 0,
       "filings": 14,
@@ -57754,11 +57749,6 @@
           "id": "punctual_pro",
           "name": "Punctual Pro",
           "blurb": "Every filing in this window landed inside 45 days."
-        },
-        {
-          "id": "paper_hands",
-          "name": "Paper Hands",
-          "blurb": "Shortest average holding period on the board."
         }
       ],
       "excluded_options": 0,
@@ -57780,7 +57770,7 @@
       "copycat_return": -0.094606,
       "copycat_alpha": -0.066675,
       "trades": 25,
-      "avg_hold_days": 106.5,
+      "avg_hold_days": 106.9,
       "avg_filing_lag": 25.6,
       "late_filings": 0,
       "filings": 34,
@@ -57809,8 +57799,8 @@
     },
     "12m": {
       "rank": 42,
-      "previous_rank": 40,
-      "rank_change": -2,
+      "previous_rank": 42,
+      "rank_change": 0,
       "streak": 0,
       "on_fire": false,
       "benched": false,
@@ -57820,7 +57810,7 @@
       "copycat_return": -0.114661,
       "copycat_alpha": -0.166788,
       "trades": 47,
-      "avg_hold_days": 93.9,
+      "avg_hold_days": 94.2,
       "avg_filing_lag": 23.0,
       "late_filings": 0,
       "filings": 47,
@@ -57849,8 +57839,8 @@
     },
     "all": {
       "rank": 61,
-      "previous_rank": 59,
-      "rank_change": -2,
+      "previous_rank": 61,
+      "rank_change": 0,
       "streak": 0,
       "on_fire": false,
       "benched": false,
@@ -57860,7 +57850,7 @@
       "copycat_return": -0.114661,
       "copycat_alpha": -0.166788,
       "trades": 47,
-      "avg_hold_days": 93.9,
+      "avg_hold_days": 94.2,
       "avg_filing_lag": 23.0,
       "late_filings": 0,
       "filings": 47,
