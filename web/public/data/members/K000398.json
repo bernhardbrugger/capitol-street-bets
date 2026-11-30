@@ -10,101 +10,101 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-10-30",
+        "date": "2026-11-02",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-06",
-        "member": 98.0769,
-        "spy": 97.2966
+        "date": "2026-11-09",
+        "member": 100.9844,
+        "spy": 100.0784
       },
       {
-        "date": "2026-11-13",
-        "member": 100.4788,
-        "spy": 99.8214
+        "date": "2026-11-16",
+        "member": 97.5249,
+        "spy": 98.3845
       },
       {
-        "date": "2026-11-20",
-        "member": 92.8147,
-        "spy": 91.2785
+        "date": "2026-11-23",
+        "member": 96.2938,
+        "spy": 96.0364
       },
       {
         "date": "2026-11-27",
-        "member": 98.3182,
-        "spy": 96.3743
+        "member": 97.6836,
+        "spy": 96.8382
       }
     ],
     "90d": [
       {
-        "date": "2026-08-31",
+        "date": "2026-09-01",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-09-08",
-        "member": 99.6856,
-        "spy": 99.8579
+        "date": "2026-09-09",
+        "member": 100.124,
+        "spy": 100.0814
       },
       {
-        "date": "2026-09-15",
-        "member": 97.3162,
-        "spy": 98.7406
+        "date": "2026-09-16",
+        "member": 98.509,
+        "spy": 98.9853
       },
       {
-        "date": "2026-09-22",
-        "member": 100.23,
-        "spy": 100.7894
+        "date": "2026-09-23",
+        "member": 101.9101,
+        "spy": 100.7603
       },
       {
-        "date": "2026-09-29",
-        "member": 100.1581,
-        "spy": 99.6009
+        "date": "2026-09-30",
+        "member": 101.1555,
+        "spy": 100.0885
       },
       {
-        "date": "2026-10-06",
-        "member": 102.5295,
-        "spy": 101.5416
+        "date": "2026-10-07",
+        "member": 102.6353,
+        "spy": 102.0033
       },
       {
-        "date": "2026-10-13",
-        "member": 101.539,
-        "spy": 101.4008
+        "date": "2026-10-14",
+        "member": 101.4865,
+        "spy": 101.0033
       },
       {
-        "date": "2026-10-20",
-        "member": 99.7981,
-        "spy": 100.233
+        "date": "2026-10-21",
+        "member": 103.259,
+        "spy": 101.4613
       },
       {
-        "date": "2026-10-27",
-        "member": 101.8238,
-        "spy": 100.3126
+        "date": "2026-10-28",
+        "member": 104.6031,
+        "spy": 101.3589
       },
       {
-        "date": "2026-11-03",
-        "member": 100.3319,
-        "spy": 98.3171
+        "date": "2026-11-04",
+        "member": 102.1034,
+        "spy": 100.6371
       },
       {
-        "date": "2026-11-10",
-        "member": 99.8852,
-        "spy": 97.7398
+        "date": "2026-11-11",
+        "member": 101.9831,
+        "spy": 99.7184
       },
       {
-        "date": "2026-11-17",
-        "member": 96.2914,
-        "spy": 95.4615
+        "date": "2026-11-18",
+        "member": 98.6322,
+        "spy": 95.8324
       },
       {
-        "date": "2026-11-24",
-        "member": 94.1286,
-        "spy": 93.6812
+        "date": "2026-11-25",
+        "member": 96.5462,
+        "spy": 94.0606
       },
       {
         "date": "2026-11-27",
-        "member": 96.9661,
-        "spy": 94.9246
+        "member": 98.6663,
+        "spy": 95.5856
       }
     ],
     "6m": [
@@ -4715,10 +4715,10 @@
       "copycat_return": -0.015645,
       "copycat_alpha": 0.020612,
       "trades": 0,
-      "avg_hold_days": 410.6,
-      "avg_filing_lag": 35.7,
+      "avg_hold_days": 411.6,
+      "avg_filing_lag": null,
       "late_filings": 0,
-      "filings": 6,
+      "filings": 0,
       "badges": [
         {
           "id": "beat_the_market",
@@ -4729,11 +4729,6 @@
           "id": "index_hugger",
           "name": "Index Hugger",
           "blurb": "Alpha landed within 2 percentage points of the S&P."
-        },
-        {
-          "id": "punctual_pro",
-          "name": "Punctual Pro",
-          "blurb": "Every filing in this window landed inside 45 days."
         }
       ],
       "excluded_options": 0,
@@ -4749,13 +4744,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.028867,
-      "alpha": 0.01983,
-      "benchmark": -0.048697,
-      "copycat_return": -0.030704,
-      "copycat_alpha": 0.017645,
+      "return": -0.012333,
+      "alpha": 0.029989,
+      "benchmark": -0.042322,
+      "copycat_return": -0.014597,
+      "copycat_alpha": 0.027597,
       "trades": 6,
-      "avg_hold_days": 418.6,
+      "avg_hold_days": 419.6,
       "avg_filing_lag": 29.2,
       "late_filings": 0,
       "filings": 12,
@@ -4764,11 +4759,6 @@
           "id": "beat_the_market",
           "name": "Beat the Market",
           "blurb": "Positive alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         },
         {
           "id": "punctual_pro",
@@ -4789,13 +4779,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.004934,
-      "alpha": 0.027692,
-      "benchmark": -0.032626,
-      "copycat_return": 0.006383,
-      "copycat_alpha": 0.040241,
+      "return": -0.00024,
+      "alpha": 0.035517,
+      "benchmark": -0.035757,
+      "copycat_return": 0.010496,
+      "copycat_alpha": 0.047742,
       "trades": 37,
-      "avg_hold_days": 409.7,
+      "avg_hold_days": 414.2,
       "avg_filing_lag": 31.0,
       "late_filings": 0,
       "filings": 39,
@@ -4830,7 +4820,7 @@
       "copycat_return": 0.074945,
       "copycat_alpha": 0.030931,
       "trades": 62,
-      "avg_hold_days": 407.5,
+      "avg_hold_days": 408.3,
       "avg_filing_lag": 29.9,
       "late_filings": 0,
       "filings": 66,
@@ -4865,7 +4855,7 @@
       "copycat_return": 0.187574,
       "copycat_alpha": 0.065795,
       "trades": 121,
-      "avg_hold_days": 395.1,
+      "avg_hold_days": 395.9,
       "avg_filing_lag": 33.3,
       "late_filings": 7,
       "filings": 157,

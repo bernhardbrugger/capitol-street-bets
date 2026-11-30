@@ -8,13 +8,975 @@
   "district": "17",
   "years_in_service": 7.9,
   "curves": {
-    "30d": [],
-    "90d": [],
-    "6m": [],
-    "12m": [],
-    "all": []
+    "30d": [
+      {
+        "date": "2026-11-02",
+        "member": 100.0,
+        "spy": 100.0
+      },
+      {
+        "date": "2026-11-09",
+        "member": 125.4526,
+        "spy": 100.0784
+      },
+      {
+        "date": "2026-11-16",
+        "member": 93.8942,
+        "spy": 98.3845
+      },
+      {
+        "date": "2026-11-23",
+        "member": 82.8541,
+        "spy": 96.0364
+      },
+      {
+        "date": "2026-11-27",
+        "member": 88.6404,
+        "spy": 96.8382
+      }
+    ],
+    "90d": [
+      {
+        "date": "2026-09-01",
+        "member": 100.0,
+        "spy": 100.0
+      },
+      {
+        "date": "2026-09-09",
+        "member": 100.9529,
+        "spy": 100.0814
+      },
+      {
+        "date": "2026-09-16",
+        "member": 97.5119,
+        "spy": 98.9853
+      },
+      {
+        "date": "2026-09-23",
+        "member": 112.5993,
+        "spy": 100.7916
+      },
+      {
+        "date": "2026-09-30",
+        "member": 116.0932,
+        "spy": 100.1116
+      },
+      {
+        "date": "2026-10-07",
+        "member": 109.423,
+        "spy": 102.0268
+      },
+      {
+        "date": "2026-10-14",
+        "member": 83.1657,
+        "spy": 101.0265
+      },
+      {
+        "date": "2026-10-21",
+        "member": 85.442,
+        "spy": 101.4847
+      },
+      {
+        "date": "2026-10-28",
+        "member": 85.8391,
+        "spy": 101.3823
+      },
+      {
+        "date": "2026-11-04",
+        "member": 78.1895,
+        "spy": 100.6603
+      },
+      {
+        "date": "2026-11-11",
+        "member": 90.1535,
+        "spy": 99.7414
+      },
+      {
+        "date": "2026-11-18",
+        "member": 62.1493,
+        "spy": 95.8544
+      },
+      {
+        "date": "2026-11-25",
+        "member": 62.3081,
+        "spy": 94.0823
+      },
+      {
+        "date": "2026-11-27",
+        "member": 66.0932,
+        "spy": 95.6077
+      }
+    ],
+    "6m": [
+      {
+        "date": "2026-06-01",
+        "member": 100.0,
+        "spy": 100.0
+      },
+      {
+        "date": "2026-06-08",
+        "member": 90.6467,
+        "spy": 97.453
+      },
+      {
+        "date": "2026-06-15",
+        "member": 88.3083,
+        "spy": 99.5109
+      },
+      {
+        "date": "2026-06-23",
+        "member": 83.5017,
+        "spy": 96.7095
+      },
+      {
+        "date": "2026-06-30",
+        "member": 76.8764,
+        "spy": 98.4483
+      },
+      {
+        "date": "2026-07-08",
+        "member": 65.0693,
+        "spy": 98.2677
+      },
+      {
+        "date": "2026-07-15",
+        "member": 54.1426,
+        "spy": 99.5083
+      },
+      {
+        "date": "2026-07-22",
+        "member": 50.0577,
+        "spy": 98.5327
+      },
+      {
+        "date": "2026-07-29",
+        "member": 46.1749,
+        "spy": 96.1663
+      },
+      {
+        "date": "2026-08-05",
+        "member": 57.6357,
+        "spy": 101.4831
+      },
+      {
+        "date": "2026-08-12",
+        "member": 65.2425,
+        "spy": 101.8391
+      },
+      {
+        "date": "2026-08-19",
+        "member": 62.5866,
+        "spy": 101.3869
+      },
+      {
+        "date": "2026-08-26",
+        "member": 57.78,
+        "spy": 100.994
+      },
+      {
+        "date": "2026-09-02",
+        "member": 54.3303,
+        "spy": 100.8727
+      },
+      {
+        "date": "2026-09-10",
+        "member": 53.1755,
+        "spy": 99.9064
+      },
+      {
+        "date": "2026-09-17",
+        "member": 58.2275,
+        "spy": 100.5352
+      },
+      {
+        "date": "2026-09-24",
+        "member": 64.9249,
+        "spy": 101.139
+      },
+      {
+        "date": "2026-10-01",
+        "member": 63.496,
+        "spy": 100.7185
+      },
+      {
+        "date": "2026-10-08",
+        "member": 56.9428,
+        "spy": 102.0289
+      },
+      {
+        "date": "2026-10-15",
+        "member": 49.5814,
+        "spy": 101.7468
+      },
+      {
+        "date": "2026-10-22",
+        "member": 44.9769,
+        "spy": 100.7145
+      },
+      {
+        "date": "2026-10-29",
+        "member": 45.7852,
+        "spy": 101.4264
+      },
+      {
+        "date": "2026-11-05",
+        "member": 38.1495,
+        "spy": 96.633
+      },
+      {
+        "date": "2026-11-12",
+        "member": 44.5439,
+        "spy": 99.8128
+      },
+      {
+        "date": "2026-11-19",
+        "member": 32.78,
+        "spy": 94.3747
+      },
+      {
+        "date": "2026-11-27",
+        "member": 36.0421,
+        "spy": 96.016
+      }
+    ],
+    "12m": [
+      {
+        "date": "2026-03-18",
+        "member": 100.0,
+        "spy": 100.0
+      },
+      {
+        "date": "2026-03-25",
+        "member": 98.7029,
+        "spy": 99.303
+      },
+      {
+        "date": "2026-04-01",
+        "member": 85.8246,
+        "spy": 99.0641
+      },
+      {
+        "date": "2026-04-09",
+        "member": 86.7202,
+        "spy": 102.7939
+      },
+      {
+        "date": "2026-04-16",
+        "member": 137.9864,
+        "spy": 106.0823
+      },
+      {
+        "date": "2026-04-23",
+        "member": 134.7437,
+        "spy": 107.1088
+      },
+      {
+        "date": "2026-04-30",
+        "member": 139.3453,
+        "spy": 108.6525
+      },
+      {
+        "date": "2026-05-07",
+        "member": 147.2514,
+        "spy": 110.6058
+      },
+      {
+        "date": "2026-05-14",
+        "member": 177.4861,
+        "spy": 113.114
+      },
+      {
+        "date": "2026-05-21",
+        "member": 181.8715,
+        "spy": 112.29
+      },
+      {
+        "date": "2026-05-29",
+        "member": 222.5757,
+        "spy": 114.3704
+      },
+      {
+        "date": "2026-06-05",
+        "member": 175.3552,
+        "spy": 111.5084
+      },
+      {
+        "date": "2026-06-12",
+        "member": 178.6597,
+        "spy": 112.1434
+      },
+      {
+        "date": "2026-06-22",
+        "member": 180.1112,
+        "spy": 112.5425
+      },
+      {
+        "date": "2026-06-29",
+        "member": 166.399,
+        "spy": 112.03
+      },
+      {
+        "date": "2026-07-07",
+        "member": 140.0865,
+        "spy": 113.0445
+      },
+      {
+        "date": "2026-07-14",
+        "member": 121.3403,
+        "spy": 113.6674
+      },
+      {
+        "date": "2026-07-21",
+        "member": 109.6665,
+        "spy": 113.1306
+      },
+      {
+        "date": "2026-07-28",
+        "member": 104.6325,
+        "spy": 112.0088
+      },
+      {
+        "date": "2026-08-04",
+        "member": 128.845,
+        "spy": 116.6155
+      },
+      {
+        "date": "2026-08-11",
+        "member": 134.1569,
+        "spy": 116.4991
+      },
+      {
+        "date": "2026-08-18",
+        "member": 136.2569,
+        "spy": 116.0289
+      },
+      {
+        "date": "2026-08-25",
+        "member": 129.8641,
+        "spy": 115.7961
+      },
+      {
+        "date": "2026-09-01",
+        "member": 116.677,
+        "spy": 115.1717
+      },
+      {
+        "date": "2026-09-09",
+        "member": 117.7888,
+        "spy": 115.2654
+      },
+      {
+        "date": "2026-09-16",
+        "member": 113.7739,
+        "spy": 114.003
+      },
+      {
+        "date": "2026-09-23",
+        "member": 131.3774,
+        "spy": 116.0833
+      },
+      {
+        "date": "2026-09-30",
+        "member": 135.454,
+        "spy": 115.3002
+      },
+      {
+        "date": "2026-10-07",
+        "member": 127.6714,
+        "spy": 117.506
+      },
+      {
+        "date": "2026-10-14",
+        "member": 97.0352,
+        "spy": 116.354
+      },
+      {
+        "date": "2026-10-21",
+        "member": 99.6912,
+        "spy": 116.8816
+      },
+      {
+        "date": "2026-10-28",
+        "member": 100.1544,
+        "spy": 116.7637
+      },
+      {
+        "date": "2026-11-04",
+        "member": 91.2292,
+        "spy": 115.9321
+      },
+      {
+        "date": "2026-11-11",
+        "member": 105.1884,
+        "spy": 114.8738
+      },
+      {
+        "date": "2026-11-18",
+        "member": 72.5139,
+        "spy": 110.3972
+      },
+      {
+        "date": "2026-11-25",
+        "member": 72.6992,
+        "spy": 108.3561
+      },
+      {
+        "date": "2026-11-27",
+        "member": 77.1155,
+        "spy": 110.1129
+      }
+    ],
+    "all": [
+      {
+        "date": "2026-03-18",
+        "member": 100.0,
+        "spy": 100.0
+      },
+      {
+        "date": "2026-03-25",
+        "member": 98.7029,
+        "spy": 99.303
+      },
+      {
+        "date": "2026-04-01",
+        "member": 85.8246,
+        "spy": 99.0641
+      },
+      {
+        "date": "2026-04-09",
+        "member": 86.7202,
+        "spy": 102.7939
+      },
+      {
+        "date": "2026-04-16",
+        "member": 137.9864,
+        "spy": 106.0823
+      },
+      {
+        "date": "2026-04-23",
+        "member": 134.7437,
+        "spy": 107.1088
+      },
+      {
+        "date": "2026-04-30",
+        "member": 139.3453,
+        "spy": 108.6525
+      },
+      {
+        "date": "2026-05-07",
+        "member": 147.2514,
+        "spy": 110.6058
+      },
+      {
+        "date": "2026-05-14",
+        "member": 177.4861,
+        "spy": 113.114
+      },
+      {
+        "date": "2026-05-21",
+        "member": 181.8715,
+        "spy": 112.29
+      },
+      {
+        "date": "2026-05-29",
+        "member": 222.5757,
+        "spy": 114.3704
+      },
+      {
+        "date": "2026-06-05",
+        "member": 175.3552,
+        "spy": 111.5084
+      },
+      {
+        "date": "2026-06-12",
+        "member": 178.6597,
+        "spy": 112.1434
+      },
+      {
+        "date": "2026-06-22",
+        "member": 180.1112,
+        "spy": 112.5425
+      },
+      {
+        "date": "2026-06-29",
+        "member": 166.399,
+        "spy": 112.03
+      },
+      {
+        "date": "2026-07-07",
+        "member": 140.0865,
+        "spy": 113.0445
+      },
+      {
+        "date": "2026-07-14",
+        "member": 121.3403,
+        "spy": 113.6674
+      },
+      {
+        "date": "2026-07-21",
+        "member": 109.6665,
+        "spy": 113.1306
+      },
+      {
+        "date": "2026-07-28",
+        "member": 104.6325,
+        "spy": 112.0088
+      },
+      {
+        "date": "2026-08-04",
+        "member": 128.845,
+        "spy": 116.6155
+      },
+      {
+        "date": "2026-08-11",
+        "member": 134.1569,
+        "spy": 116.4991
+      },
+      {
+        "date": "2026-08-18",
+        "member": 136.2569,
+        "spy": 116.0289
+      },
+      {
+        "date": "2026-08-25",
+        "member": 129.8641,
+        "spy": 115.7961
+      },
+      {
+        "date": "2026-09-01",
+        "member": 116.677,
+        "spy": 115.1717
+      },
+      {
+        "date": "2026-09-09",
+        "member": 117.7888,
+        "spy": 115.2654
+      },
+      {
+        "date": "2026-09-16",
+        "member": 113.7739,
+        "spy": 114.003
+      },
+      {
+        "date": "2026-09-23",
+        "member": 131.3774,
+        "spy": 116.0833
+      },
+      {
+        "date": "2026-09-30",
+        "member": 135.454,
+        "spy": 115.3002
+      },
+      {
+        "date": "2026-10-07",
+        "member": 127.6714,
+        "spy": 117.506
+      },
+      {
+        "date": "2026-10-14",
+        "member": 97.0352,
+        "spy": 116.354
+      },
+      {
+        "date": "2026-10-21",
+        "member": 99.6912,
+        "spy": 116.8816
+      },
+      {
+        "date": "2026-10-28",
+        "member": 100.1544,
+        "spy": 116.7637
+      },
+      {
+        "date": "2026-11-04",
+        "member": 91.2292,
+        "spy": 115.9321
+      },
+      {
+        "date": "2026-11-11",
+        "member": 105.1884,
+        "spy": 114.8738
+      },
+      {
+        "date": "2026-11-18",
+        "member": 72.5139,
+        "spy": 110.3972
+      },
+      {
+        "date": "2026-11-25",
+        "member": 72.6992,
+        "spy": 108.3561
+      },
+      {
+        "date": "2026-11-27",
+        "member": 77.1155,
+        "spy": 110.1129
+      }
+    ]
   },
-  "trades": [],
+  "trades": [
+    {
+      "transaction_date": "2026-04-08",
+      "filed_date": "2026-04-14",
+      "lag_days": 6,
+      "late": false,
+      "side": "buy",
+      "symbol": "",
+      "asset_name": "MARRIOTT INTL INC NEW SER LL NOTE 5.45000% 09/15/2026 (571903BM4) [CS]",
+      "asset_type_code": "CS",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": false,
+      "exclude_reason": "non_stock",
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-03-18",
+      "filed_date": "2026-04-14",
+      "lag_days": 27,
+      "late": false,
+      "side": "buy",
+      "symbol": "IONQ",
+      "asset_name": "IonQ, Inc. Common Stock (IONQ) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2025-07-10",
+      "filed_date": "2025-07-16",
+      "lag_days": 6,
+      "late": false,
+      "side": "buy",
+      "symbol": "",
+      "asset_name": "GENERAL MTRS FINL CO INC NOTE 5.40000% 04/06/2026 CALL MAKE WHOLE ( 37045XEF9) [CS]",
+      "asset_type_code": "CS",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": false,
+      "exclude_reason": "non_stock",
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2025-02-19",
+      "filed_date": "2025-04-04",
+      "lag_days": 44,
+      "late": false,
+      "side": "sell",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. Common Stock (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2024-03-28",
+      "filed_date": "2024-04-06",
+      "lag_days": 9,
+      "late": false,
+      "side": "sell",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. Common Stock (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2024-02-16",
+      "filed_date": "2024-03-15",
+      "lag_days": 28,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. Common Stock (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2023-07-03",
+      "filed_date": "2023-08-09",
+      "lag_days": 37,
+      "late": false,
+      "side": "sell",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2023-02-17",
+      "filed_date": "2023-03-15",
+      "lag_days": 26,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2023-02-06",
+      "filed_date": "2023-03-15",
+      "lag_days": 37,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2022-08-25",
+      "filed_date": "2022-09-27",
+      "lag_days": 33,
+      "late": false,
+      "side": "sell",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2022-02-23",
+      "filed_date": "2022-03-03",
+      "lag_days": 8,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2022-02-09",
+      "filed_date": "2022-03-03",
+      "lag_days": 22,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2022-02-08",
+      "filed_date": "2022-03-03",
+      "lag_days": 23,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2021-03-10",
+      "filed_date": "2022-03-03",
+      "lag_days": 358,
+      "late": true,
+      "side": "sell",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2021-03-09",
+      "filed_date": "2021-04-02",
+      "lag_days": 24,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2021-02-08",
+      "filed_date": "2021-02-24",
+      "lag_days": 16,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2021-02-07",
+      "filed_date": "2021-02-24",
+      "lag_days": 17,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2021-02-06",
+      "filed_date": "2021-02-24",
+      "lag_days": 18,
+      "late": false,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2020-02-06",
+      "filed_date": "2020-04-24",
+      "lag_days": 78,
+      "late": true,
+      "side": "buy",
+      "symbol": "SNV",
+      "asset_name": "Synovus Financial Corp. (SNV) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SPOUSE",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    }
+  ],
   "windows": {
     "30d": {
       "rank": null,
@@ -23,21 +985,27 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": null,
-      "alpha": null,
-      "benchmark": null,
-      "copycat_return": null,
-      "copycat_alpha": null,
+      "return": -0.168775,
+      "alpha": -0.132518,
+      "benchmark": -0.036257,
+      "copycat_return": -0.168775,
+      "copycat_alpha": -0.132518,
       "trades": 0,
-      "avg_hold_days": null,
+      "avg_hold_days": 257.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
-      "badges": [],
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        }
+      ],
       "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 0,
+      "excluded_non_stock": 2,
+      "excluded_unknown": 15,
+      "unmatched_sells": 1,
       "uncopyable": 0
     },
     "90d": {
@@ -47,21 +1015,27 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": null,
-      "alpha": null,
-      "benchmark": null,
-      "copycat_return": null,
-      "copycat_alpha": null,
+      "return": -0.339068,
+      "alpha": -0.295145,
+      "benchmark": -0.043923,
+      "copycat_return": -0.339068,
+      "copycat_alpha": -0.295145,
       "trades": 0,
-      "avg_hold_days": null,
+      "avg_hold_days": 257.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
-      "badges": [],
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        }
+      ],
       "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 0,
+      "excluded_non_stock": 2,
+      "excluded_unknown": 15,
+      "unmatched_sells": 1,
       "uncopyable": 0
     },
     "6m": {
@@ -71,21 +1045,27 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": null,
-      "alpha": null,
-      "benchmark": null,
-      "copycat_return": null,
-      "copycat_alpha": null,
+      "return": -0.639579,
+      "alpha": -0.599739,
+      "benchmark": -0.03984,
+      "copycat_return": -0.639579,
+      "copycat_alpha": -0.599739,
       "trades": 0,
-      "avg_hold_days": null,
+      "avg_hold_days": 257.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
-      "badges": [],
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        }
+      ],
       "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 0,
+      "excluded_non_stock": 2,
+      "excluded_unknown": 15,
+      "unmatched_sells": 1,
       "uncopyable": 0
     },
     "12m": {
@@ -95,21 +1075,32 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": null,
-      "alpha": null,
-      "benchmark": null,
-      "copycat_return": null,
-      "copycat_alpha": null,
-      "trades": 0,
-      "avg_hold_days": null,
-      "avg_filing_lag": null,
+      "return": -0.228845,
+      "alpha": -0.329974,
+      "benchmark": 0.101129,
+      "copycat_return": -0.301734,
+      "copycat_alpha": -0.350491,
+      "trades": 1,
+      "avg_hold_days": 257.0,
+      "avg_filing_lag": 27.0,
       "late_filings": 0,
-      "filings": 0,
-      "badges": [],
+      "filings": 1,
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
+        }
+      ],
       "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 0,
+      "excluded_non_stock": 2,
+      "excluded_unknown": 15,
+      "unmatched_sells": 1,
       "uncopyable": 0
     },
     "all": {
@@ -119,21 +1110,27 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": null,
-      "alpha": null,
-      "benchmark": null,
-      "copycat_return": null,
-      "copycat_alpha": null,
-      "trades": 0,
-      "avg_hold_days": null,
-      "avg_filing_lag": null,
-      "late_filings": 0,
-      "filings": 0,
-      "badges": [],
+      "return": -0.228845,
+      "alpha": -0.329974,
+      "benchmark": 0.101129,
+      "copycat_return": -0.301734,
+      "copycat_alpha": -0.350491,
+      "trades": 2,
+      "avg_hold_days": 257.0,
+      "avg_filing_lag": 47.4,
+      "late_filings": 2,
+      "filings": 17,
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        }
+      ],
       "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 0,
+      "excluded_non_stock": 2,
+      "excluded_unknown": 15,
+      "unmatched_sells": 1,
       "uncopyable": 0
     }
   }
