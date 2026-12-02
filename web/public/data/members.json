@@ -78,13 +78,6 @@
       "state": "TX"
     },
     {
-      "bioguide_id": "A000383",
-      "name": "Alan Armstrong",
-      "chamber": "Senate",
-      "party": "R",
-      "state": "OK"
-    },
-    {
       "bioguide_id": "P000145",
       "name": "Alex Padilla",
       "chamber": "Senate",
@@ -237,6 +230,13 @@
       "chamber": "House",
       "party": "R",
       "state": "IA"
+    },
+    {
+      "bioguide_id": "M001244",
+      "name": "Ashley Moody",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "FL"
     },
     {
       "bioguide_id": "P000048",
@@ -1828,6 +1828,13 @@
       "state": "MD"
     },
     {
+      "bioguide_id": "H001104",
+      "name": "Jon Husted",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "O000174",
       "name": "Jon Ossoff",
       "chamber": "Senate",
@@ -2004,6 +2011,13 @@
     },
     {
       "bioguide_id": "H001082",
+      "name": "Kevin Hern",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OK"
+    },
+    {
+      "bioguide_id": "T000493",
       "name": "Kevin Hern",
       "chamber": "House",
       "party": "R",
@@ -3760,11 +3774,11 @@
       "state": "CA"
     },
     {
-      "bioguide_id": "M001244",
-      "name": "Ashley Moody",
+      "bioguide_id": "A000383",
+      "name": "Alan Armstrong",
       "chamber": "Senate",
       "party": "R",
-      "state": "FL"
+      "state": "OK"
     },
     {
       "bioguide_id": "G000596",
