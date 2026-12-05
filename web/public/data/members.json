@@ -3781,6 +3781,27 @@
       "state": "OK"
     },
     {
+      "bioguide_id": "A000378",
+      "name": "Cynthia Axne",
+      "chamber": "House",
+      "party": "D",
+      "state": "IA"
+    },
+    {
+      "bioguide_id": "B000574",
+      "name": "Earl Blumenauer",
+      "chamber": "House",
+      "party": "D",
+      "state": "OR"
+    },
+    {
+      "bioguide_id": "A000367",
+      "name": "Justin Amash",
+      "chamber": "House",
+      "party": "Libertarian",
+      "state": "MI"
+    },
+    {
       "bioguide_id": "A000360",
       "name": "Lamar Alexander",
       "chamber": "Senate",
@@ -3800,6 +3821,13 @@
       "chamber": "Senate",
       "party": "R",
       "state": "OK"
+    },
+    {
+      "bioguide_id": "B000575",
+      "name": "Roy Blunt",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "MO"
     }
   ]
 }

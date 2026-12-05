@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-11-04",
+        "date": "2026-11-05",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-11",
-        "member": 100.4982,
-        "spy": 99.0871
+        "date": "2026-11-12",
+        "member": 103.0497,
+        "spy": 103.2906
       },
       {
-        "date": "2026-11-18",
-        "member": 97.001,
-        "spy": 95.2257
+        "date": "2026-11-19",
+        "member": 98.3842,
+        "spy": 97.663
       },
       {
-        "date": "2026-11-25",
-        "member": 96.4323,
-        "spy": 93.4651
+        "date": "2026-11-27",
+        "member": 99.0985,
+        "spy": 99.3615
       },
       {
-        "date": "2026-12-03",
-        "member": 97.6072,
-        "spy": 96.3968
+        "date": "2026-12-04",
+        "member": 99.8701,
+        "spy": 99.3288
       }
     ],
     "90d": [
@@ -102,141 +102,141 @@
         "spy": 96.462
       },
       {
-        "date": "2026-12-03",
-        "member": 97.0618,
-        "spy": 96.5037
+        "date": "2026-12-04",
+        "member": 97.44,
+        "spy": 95.0546
       }
     ],
     "6m": [
       {
-        "date": "2026-06-05",
+        "date": "2026-06-08",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-06-12",
-        "member": 98.7097,
-        "spy": 100.5695
+        "date": "2026-06-15",
+        "member": 96.6301,
+        "spy": 102.1117
       },
       {
-        "date": "2026-06-22",
-        "member": 96.4845,
-        "spy": 100.9274
+        "date": "2026-06-23",
+        "member": 97.1739,
+        "spy": 99.237
       },
       {
-        "date": "2026-06-29",
-        "member": 95.6718,
-        "spy": 100.4678
+        "date": "2026-06-30",
+        "member": 95.4663,
+        "spy": 101.0213
       },
       {
-        "date": "2026-07-07",
-        "member": 97.0583,
-        "spy": 101.3775
+        "date": "2026-07-08",
+        "member": 97.4872,
+        "spy": 100.836
       },
       {
-        "date": "2026-07-14",
-        "member": 97.9125,
-        "spy": 101.9361
+        "date": "2026-07-15",
+        "member": 97.4294,
+        "spy": 102.109
       },
       {
-        "date": "2026-07-21",
-        "member": 99.8487,
-        "spy": 101.4548
+        "date": "2026-07-22",
+        "member": 99.6709,
+        "spy": 101.1079
       },
       {
-        "date": "2026-07-28",
-        "member": 98.5299,
-        "spy": 100.4488
+        "date": "2026-07-29",
+        "member": 98.6898,
+        "spy": 98.6797
       },
       {
-        "date": "2026-08-04",
-        "member": 97.6134,
-        "spy": 104.58
+        "date": "2026-08-05",
+        "member": 96.3483,
+        "spy": 104.1354
       },
       {
-        "date": "2026-08-11",
-        "member": 99.7689,
-        "spy": 104.4756
+        "date": "2026-08-12",
+        "member": 98.8918,
+        "spy": 104.5007
       },
       {
-        "date": "2026-08-18",
-        "member": 100.1444,
-        "spy": 104.054
+        "date": "2026-08-19",
+        "member": 99.62,
+        "spy": 104.0367
       },
       {
-        "date": "2026-08-25",
-        "member": 101.21,
-        "spy": 103.8452
+        "date": "2026-08-26",
+        "member": 100.9707,
+        "spy": 103.6336
       },
       {
-        "date": "2026-09-01",
-        "member": 102.0875,
-        "spy": 103.2852
+        "date": "2026-09-02",
+        "member": 101.6923,
+        "spy": 103.5091
       },
       {
-        "date": "2026-09-09",
-        "member": 102.9249,
-        "spy": 103.3693
+        "date": "2026-09-10",
+        "member": 102.0952,
+        "spy": 102.5175
       },
       {
-        "date": "2026-09-16",
-        "member": 100.9839,
-        "spy": 102.2371
+        "date": "2026-09-17",
+        "member": 100.3682,
+        "spy": 103.1628
       },
       {
-        "date": "2026-09-23",
-        "member": 98.681,
-        "spy": 104.1028
+        "date": "2026-09-24",
+        "member": 98.8705,
+        "spy": 103.7824
       },
       {
-        "date": "2026-09-30",
-        "member": 95.8616,
-        "spy": 103.4004
+        "date": "2026-10-01",
+        "member": 96.4719,
+        "spy": 103.3508
       },
       {
-        "date": "2026-10-07",
-        "member": 98.9626,
-        "spy": 105.3786
+        "date": "2026-10-08",
+        "member": 99.8572,
+        "spy": 104.6955
       },
       {
-        "date": "2026-10-14",
-        "member": 102.3933,
-        "spy": 104.3455
+        "date": "2026-10-15",
+        "member": 101.6383,
+        "spy": 104.406
       },
       {
-        "date": "2026-10-21",
-        "member": 104.8737,
-        "spy": 104.8187
+        "date": "2026-10-22",
+        "member": 104.4946,
+        "spy": 103.3468
       },
       {
-        "date": "2026-10-28",
-        "member": 107.274,
-        "spy": 104.7129
+        "date": "2026-10-29",
+        "member": 107.1433,
+        "spy": 104.0773
       },
       {
-        "date": "2026-11-04",
-        "member": 101.6358,
-        "spy": 103.9672
+        "date": "2026-11-05",
+        "member": 99.1805,
+        "spy": 99.1586
       },
       {
-        "date": "2026-11-11",
-        "member": 102.1422,
-        "spy": 103.0181
+        "date": "2026-11-12",
+        "member": 102.2052,
+        "spy": 102.4215
       },
       {
-        "date": "2026-11-18",
-        "member": 98.5877,
-        "spy": 99.0035
+        "date": "2026-11-19",
+        "member": 97.5779,
+        "spy": 96.8413
       },
       {
-        "date": "2026-11-25",
-        "member": 98.0097,
-        "spy": 97.1731
+        "date": "2026-11-27",
+        "member": 98.2864,
+        "spy": 98.5255
       },
       {
-        "date": "2026-12-03",
-        "member": 99.2039,
-        "spy": 100.221
+        "date": "2026-12-04",
+        "member": 99.0517,
+        "spy": 98.493
       }
     ],
     "12m": [
@@ -426,9 +426,9 @@
         "spy": 110.6645
       },
       {
-        "date": "2026-12-03",
-        "member": 101.1984,
-        "spy": 111.6097
+        "date": "2026-12-04",
+        "member": 101.5927,
+        "spy": 109.9337
       }
     ],
     "all": [
@@ -618,9 +618,9 @@
         "spy": 110.6645
       },
       {
-        "date": "2026-12-03",
-        "member": 101.1984,
-        "spy": 111.6097
+        "date": "2026-12-04",
+        "member": 101.5927,
+        "spy": 109.9337
       }
     ]
   },
@@ -1356,13 +1356,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.023928,
-      "alpha": 0.012105,
-      "benchmark": -0.036032,
-      "copycat_return": -0.024468,
-      "copycat_alpha": 0.011564,
+      "return": -0.001299,
+      "alpha": 0.005413,
+      "benchmark": -0.006712,
+      "copycat_return": -0.001886,
+      "copycat_alpha": 0.004826,
       "trades": 0,
-      "avg_hold_days": 266.0,
+      "avg_hold_days": 267.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -1391,13 +1391,43 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.023515,
-      "alpha": 0.016748,
-      "benchmark": -0.040263,
-      "copycat_return": -0.021865,
-      "copycat_alpha": 0.018398,
+      "return": -0.019711,
+      "alpha": 0.034964,
+      "benchmark": -0.054675,
+      "copycat_return": -0.017986,
+      "copycat_alpha": 0.036689,
       "trades": 0,
-      "avg_hold_days": 266.0,
+      "avg_hold_days": 267.0,
+      "avg_filing_lag": null,
+      "late_filings": 0,
+      "filings": 0,
+      "badges": [
+        {
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 0,
+      "excluded_unknown": 4,
+      "unmatched_sells": 7,
+      "uncopyable": 0
+    },
+    "6m": {
+      "rank": null,
+      "previous_rank": null,
+      "rank_change": null,
+      "streak": 0,
+      "on_fire": false,
+      "benched": true,
+      "return": -0.004096,
+      "alpha": 0.008743,
+      "benchmark": -0.01284,
+      "copycat_return": -0.002364,
+      "copycat_alpha": 0.010476,
+      "trades": 0,
+      "avg_hold_days": 267.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -1419,55 +1449,20 @@
       "unmatched_sells": 7,
       "uncopyable": 0
     },
-    "6m": {
-      "rank": null,
-      "previous_rank": null,
-      "rank_change": null,
-      "streak": 0,
-      "on_fire": false,
-      "benched": true,
-      "return": -0.007961,
-      "alpha": -0.010171,
-      "benchmark": 0.00221,
-      "copycat_return": -0.006305,
-      "copycat_alpha": -0.008515,
-      "trades": 0,
-      "avg_hold_days": 266.0,
-      "avg_filing_lag": null,
-      "late_filings": 0,
-      "filings": 0,
-      "badges": [
-        {
-          "id": "market_beat_you",
-          "name": "The Market Beat You",
-          "blurb": "Negative alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 4,
-      "unmatched_sells": 7,
-      "uncopyable": 0
-    },
     "12m": {
-      "rank": 39,
-      "previous_rank": 38,
-      "rank_change": -1,
-      "streak": 0,
+      "rank": 37,
+      "previous_rank": 39,
+      "rank_change": 2,
+      "streak": 1,
       "on_fire": false,
       "benched": false,
-      "return": 0.011984,
-      "alpha": -0.104113,
-      "benchmark": 0.116097,
-      "copycat_return": 0.011596,
-      "copycat_alpha": -0.044466,
+      "return": 0.015927,
+      "alpha": -0.083411,
+      "benchmark": 0.099337,
+      "copycat_return": 0.015608,
+      "copycat_alpha": -0.024596,
       "trades": 8,
-      "avg_hold_days": 266.0,
+      "avg_hold_days": 267.0,
       "avg_filing_lag": 32.7,
       "late_filings": 0,
       "filings": 9,
@@ -1490,19 +1485,19 @@
       "uncopyable": 0
     },
     "all": {
-      "rank": 57,
-      "previous_rank": 54,
-      "rank_change": -3,
-      "streak": 0,
+      "rank": 54,
+      "previous_rank": 57,
+      "rank_change": 3,
+      "streak": 1,
       "on_fire": false,
       "benched": false,
-      "return": 0.011984,
-      "alpha": -0.104113,
-      "benchmark": 0.116097,
-      "copycat_return": 0.011596,
-      "copycat_alpha": -0.044466,
+      "return": 0.015927,
+      "alpha": -0.083411,
+      "benchmark": 0.099337,
+      "copycat_return": 0.015608,
+      "copycat_alpha": -0.024596,
       "trades": 12,
-      "avg_hold_days": 266.0,
+      "avg_hold_days": 267.0,
       "avg_filing_lag": 32.6,
       "late_filings": 0,
       "filings": 16,
