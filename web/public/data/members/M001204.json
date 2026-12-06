@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-11-05",
+        "date": "2026-11-06",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-12",
-        "member": 113.2017,
-        "spy": 103.2906
+        "date": "2026-11-13",
+        "member": 103.6047,
+        "spy": 102.5949
       },
       {
-        "date": "2026-11-19",
-        "member": 111.9803,
-        "spy": 97.663
+        "date": "2026-11-20",
+        "member": 95.1739,
+        "spy": 93.8147
       },
       {
-        "date": "2026-11-27",
-        "member": 108.065,
-        "spy": 99.3615
+        "date": "2026-11-30",
+        "member": 102.7184,
+        "spy": 99.6777
       },
       {
         "date": "2026-12-04",
-        "member": 106.7869,
-        "spy": 99.3288
+        "member": 98.3168,
+        "spy": 99.0194
       }
     ],
     "90d": [
@@ -2076,31 +2076,26 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": 0.067869,
-      "alpha": 0.074581,
-      "benchmark": -0.006712,
-      "copycat_return": 0.067869,
-      "copycat_alpha": 0.074581,
+      "return": -0.016832,
+      "alpha": -0.007026,
+      "benchmark": -0.009806,
+      "copycat_return": -0.016832,
+      "copycat_alpha": -0.007026,
       "trades": 0,
-      "avg_hold_days": 173.0,
-      "avg_filing_lag": 41.0,
+      "avg_hold_days": 174.0,
+      "avg_filing_lag": null,
       "late_filings": 0,
-      "filings": 1,
+      "filings": 0,
       "badges": [
         {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
         },
         {
-          "id": "punctual_pro",
-          "name": "Punctual Pro",
-          "blurb": "Every filing in this window landed inside 45 days."
-        },
-        {
-          "id": "fashionably_late",
-          "name": "Fashionably Late",
-          "blurb": "Highest average gap between the trade and the filing."
+          "id": "index_hugger",
+          "name": "Index Hugger",
+          "blurb": "Alpha landed within 2 percentage points of the S&P."
         }
       ],
       "excluded_options": 0,
@@ -2122,7 +2117,7 @@
       "copycat_return": -0.107739,
       "copycat_alpha": -0.053064,
       "trades": 1,
-      "avg_hold_days": 173.0,
+      "avg_hold_days": 174.0,
       "avg_filing_lag": 42.5,
       "late_filings": 0,
       "filings": 2,
@@ -2162,7 +2157,7 @@
       "copycat_return": -0.185123,
       "copycat_alpha": -0.162701,
       "trades": 3,
-      "avg_hold_days": 173.0,
+      "avg_hold_days": 174.0,
       "avg_filing_lag": 34.5,
       "late_filings": 0,
       "filings": 4,
@@ -2202,7 +2197,7 @@
       "copycat_return": -0.185123,
       "copycat_alpha": -0.162701,
       "trades": 9,
-      "avg_hold_days": 173.0,
+      "avg_hold_days": 174.0,
       "avg_filing_lag": 31.2,
       "late_filings": 0,
       "filings": 9,
@@ -2242,7 +2237,7 @@
       "copycat_return": -0.185123,
       "copycat_alpha": -0.162701,
       "trades": 18,
-      "avg_hold_days": 173.0,
+      "avg_hold_days": 174.0,
       "avg_filing_lag": 312.4,
       "late_filings": 57,
       "filings": 79,
