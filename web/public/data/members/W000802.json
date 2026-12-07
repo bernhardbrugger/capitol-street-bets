@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-11-06",
+        "date": "2026-11-09",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-13",
-        "member": 105.8464,
-        "spy": 102.5949
+        "date": "2026-11-16",
+        "member": 95.2474,
+        "spy": 98.3074
       },
       {
-        "date": "2026-11-20",
-        "member": 97.123,
-        "spy": 93.8147
+        "date": "2026-11-23",
+        "member": 97.4967,
+        "spy": 95.9612
       },
       {
-        "date": "2026-11-30",
-        "member": 110.2396,
-        "spy": 99.6777
+        "date": "2026-12-01",
+        "member": 106.0693,
+        "spy": 98.1878
       },
       {
         "date": "2026-12-04",
-        "member": 110.9078,
-        "spy": 99.0194
+        "member": 103.959,
+        "spy": 96.7304
       }
     ],
     "90d": [
@@ -16531,7 +16531,7 @@
       "copycat_return": 0.119928,
       "copycat_alpha": 0.129734,
       "trades": 0,
-      "avg_hold_days": 293.6,
+      "avg_hold_days": 294.6,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -16555,13 +16555,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.061664,
-      "alpha": -0.006989,
-      "benchmark": -0.054675,
-      "copycat_return": -0.07435,
-      "copycat_alpha": -0.019675,
+      "return": -0.085016,
+      "alpha": -0.035562,
+      "benchmark": -0.049454,
+      "copycat_return": -0.100122,
+      "copycat_alpha": -0.050667,
       "trades": 2,
-      "avg_hold_days": 293.6,
+      "avg_hold_days": 294.6,
       "avg_filing_lag": 24.4,
       "late_filings": 0,
       "filings": 7,
@@ -16570,11 +16570,6 @@
           "id": "market_beat_you",
           "name": "The Market Beat You",
           "blurb": "Negative alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         },
         {
           "id": "punctual_pro",
@@ -16595,13 +16590,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.176165,
-      "alpha": -0.165979,
-      "benchmark": -0.010186,
-      "copycat_return": -0.072308,
-      "copycat_alpha": -0.053172,
+      "return": -0.170926,
+      "alpha": -0.15989,
+      "benchmark": -0.011037,
+      "copycat_return": -0.066399,
+      "copycat_alpha": -0.046351,
       "trades": 18,
-      "avg_hold_days": 293.6,
+      "avg_hold_days": 294.6,
       "avg_filing_lag": 18.9,
       "late_filings": 0,
       "filings": 18,
@@ -16641,7 +16636,7 @@
       "copycat_return": -0.029548,
       "copycat_alpha": -0.037477,
       "trades": 34,
-      "avg_hold_days": 293.6,
+      "avg_hold_days": 294.6,
       "avg_filing_lag": 19.4,
       "late_filings": 0,
       "filings": 34,
@@ -16681,7 +16676,7 @@
       "copycat_return": -0.038279,
       "copycat_alpha": -0.049841,
       "trades": 64,
-      "avg_hold_days": 293.6,
+      "avg_hold_days": 294.6,
       "avg_filing_lag": 64.4,
       "late_filings": 106,
       "filings": 638,

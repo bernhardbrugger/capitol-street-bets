@@ -3781,11 +3781,25 @@
       "state": "OK"
     },
     {
+      "bioguide_id": "B001286",
+      "name": "Cheri Bustos",
+      "chamber": "House",
+      "party": "D",
+      "state": "IL"
+    },
+    {
       "bioguide_id": "A000378",
       "name": "Cynthia Axne",
       "chamber": "House",
       "party": "D",
       "state": "IA"
+    },
+    {
+      "bioguide_id": "B001311",
+      "name": "Dan Bishop",
+      "chamber": "House",
+      "party": "R",
+      "state": "NC"
     },
     {
       "bioguide_id": "B000574",
@@ -3802,11 +3816,25 @@
       "state": "MI"
     },
     {
+      "bioguide_id": "B001297",
+      "name": "Ken Buck",
+      "chamber": "House",
+      "party": "R",
+      "state": "CO"
+    },
+    {
       "bioguide_id": "A000360",
       "name": "Lamar Alexander",
       "chamber": "Senate",
       "party": "R",
       "state": "TN"
+    },
+    {
+      "bioguide_id": "B001275",
+      "name": "Larry Bucshon",
+      "chamber": "House",
+      "party": "R",
+      "state": "IN"
     },
     {
       "bioguide_id": "G000596",
@@ -3830,11 +3858,25 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "B001274",
+      "name": "Mo Brooks",
+      "chamber": "House",
+      "party": "R",
+      "state": "AL"
+    },
+    {
       "bioguide_id": "B000575",
       "name": "Roy Blunt",
       "chamber": "Senate",
       "party": "R",
       "state": "MO"
+    },
+    {
+      "bioguide_id": "B001284",
+      "name": "Susan W. Brooks",
+      "chamber": "House",
+      "party": "R",
+      "state": "IN"
     }
   ]
 }

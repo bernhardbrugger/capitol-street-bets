@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-11-06",
+        "date": "2026-11-09",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-13",
-        "member": 104.5228,
-        "spy": 102.5949
+        "date": "2026-11-16",
+        "member": 98.422,
+        "spy": 98.3074
       },
       {
-        "date": "2026-11-20",
-        "member": 94.1824,
-        "spy": 93.8147
+        "date": "2026-11-23",
+        "member": 95.1691,
+        "spy": 95.9612
       },
       {
-        "date": "2026-11-30",
-        "member": 100.2463,
-        "spy": 99.6777
+        "date": "2026-12-01",
+        "member": 98.3139,
+        "spy": 98.1878
       },
       {
         "date": "2026-12-04",
-        "member": 101.393,
-        "spy": 99.0194
+        "member": 97.7943,
+        "spy": 96.7304
       }
     ],
     "90d": [
@@ -11651,7 +11651,7 @@
       "copycat_return": 0.013443,
       "copycat_alpha": 0.023248,
       "trades": 0,
-      "avg_hold_days": 603.7,
+      "avg_hold_days": 604.7,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -11675,13 +11675,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.072416,
-      "alpha": -0.017741,
-      "benchmark": -0.054675,
-      "copycat_return": -0.073051,
-      "copycat_alpha": -0.018377,
+      "return": -0.07808,
+      "alpha": -0.028625,
+      "benchmark": -0.049454,
+      "copycat_return": -0.078737,
+      "copycat_alpha": -0.029283,
       "trades": 0,
-      "avg_hold_days": 603.7,
+      "avg_hold_days": 604.7,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -11690,11 +11690,6 @@
           "id": "market_beat_you",
           "name": "The Market Beat You",
           "blurb": "Negative alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         }
       ],
       "excluded_options": 0,
@@ -11710,13 +11705,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.026715,
-      "alpha": -0.013875,
-      "benchmark": -0.01284,
-      "copycat_return": -0.02768,
-      "copycat_alpha": -0.014841,
+      "return": -0.041423,
+      "alpha": -0.026353,
+      "benchmark": -0.01507,
+      "copycat_return": -0.042401,
+      "copycat_alpha": -0.027331,
       "trades": 0,
-      "avg_hold_days": 603.7,
+      "avg_hold_days": 604.7,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -11725,11 +11720,6 @@
           "id": "market_beat_you",
           "name": "The Market Beat You",
           "blurb": "Negative alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         }
       ],
       "excluded_options": 0,
@@ -11751,7 +11741,7 @@
       "copycat_return": 0.164408,
       "copycat_alpha": 0.102587,
       "trades": 0,
-      "avg_hold_days": 603.7,
+      "avg_hold_days": 604.7,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -11781,7 +11771,7 @@
       "copycat_return": 0.437175,
       "copycat_alpha": 0.204412,
       "trades": 300,
-      "avg_hold_days": 600.1,
+      "avg_hold_days": 601.1,
       "avg_filing_lag": 7.3,
       "late_filings": 0,
       "filings": 508,
