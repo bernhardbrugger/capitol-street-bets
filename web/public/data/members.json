@@ -2017,13 +2017,6 @@
       "state": "OK"
     },
     {
-      "bioguide_id": "T000493",
-      "name": "Kevin Hern",
-      "chamber": "House",
-      "party": "R",
-      "state": "OK"
-    },
-    {
       "bioguide_id": "K000401",
       "name": "Kevin Kiley",
       "chamber": "House",
@@ -2344,6 +2337,13 @@
       "chamber": "House",
       "party": "D",
       "state": "CA"
+    },
+    {
+      "bioguide_id": "T000493",
+      "name": "Mark Tedford",
+      "chamber": "House",
+      "party": "R",
+      "state": "OK"
     },
     {
       "bioguide_id": "S001188",
@@ -3781,6 +3781,13 @@
       "state": "OK"
     },
     {
+      "bioguide_id": "C000141",
+      "name": "Benjamin L. Cardin",
+      "chamber": "Senate",
+      "party": "D",
+      "state": "MD"
+    },
+    {
       "bioguide_id": "B001286",
       "name": "Cheri Bustos",
       "chamber": "House",
@@ -3872,11 +3879,32 @@
       "state": "MO"
     },
     {
+      "bioguide_id": "C000266",
+      "name": "Steve Chabot",
+      "chamber": "House",
+      "party": "R",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "B001284",
       "name": "Susan W. Brooks",
       "chamber": "House",
       "party": "R",
       "state": "IN"
+    },
+    {
+      "bioguide_id": "C000174",
+      "name": "Thomas R. Carper",
+      "chamber": "Senate",
+      "party": "D",
+      "state": "DE"
+    },
+    {
+      "bioguide_id": "C001049",
+      "name": "Wm. Lacy Clay",
+      "chamber": "House",
+      "party": "D",
+      "state": "MO"
     }
   ]
 }
