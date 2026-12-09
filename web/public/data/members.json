@@ -3816,11 +3816,25 @@
       "state": "OR"
     },
     {
+      "bioguide_id": "C001078",
+      "name": "Gerald E. Connolly",
+      "chamber": "House",
+      "party": "D",
+      "state": "VA"
+    },
+    {
       "bioguide_id": "A000367",
       "name": "Justin Amash",
       "chamber": "House",
       "party": "Libertarian",
       "state": "MI"
+    },
+    {
+      "bioguide_id": "C001062",
+      "name": "K. Michael Conaway",
+      "chamber": "House",
+      "party": "R",
+      "state": "TX"
     },
     {
       "bioguide_id": "B001297",
@@ -3870,6 +3884,13 @@
       "chamber": "House",
       "party": "R",
       "state": "AL"
+    },
+    {
+      "bioguide_id": "C001070",
+      "name": "Robert P. Casey, Jr.",
+      "chamber": "Senate",
+      "party": "D",
+      "state": "PA"
     },
     {
       "bioguide_id": "B000575",
