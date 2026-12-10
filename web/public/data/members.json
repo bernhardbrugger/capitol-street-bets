@@ -3858,6 +3858,13 @@
       "state": "IN"
     },
     {
+      "bioguide_id": "C001104",
+      "name": "Madison Cawthorn",
+      "chamber": "House",
+      "party": "R",
+      "state": "NC"
+    },
+    {
       "bioguide_id": "G000596",
       "name": "Marjorie Taylor Greene",
       "chamber": "House",
@@ -3907,11 +3914,25 @@
       "state": "OH"
     },
     {
+      "bioguide_id": "D000598",
+      "name": "Susan A. Davis",
+      "chamber": "House",
+      "party": "D",
+      "state": "CA"
+    },
+    {
       "bioguide_id": "B001284",
       "name": "Susan W. Brooks",
       "chamber": "House",
       "party": "R",
       "state": "IN"
+    },
+    {
+      "bioguide_id": "C001124",
+      "name": "TJ Cox",
+      "chamber": "House",
+      "party": "D",
+      "state": "CA"
     },
     {
       "bioguide_id": "C000174",
