@@ -3823,6 +3823,13 @@
       "state": "VA"
     },
     {
+      "bioguide_id": "D000615",
+      "name": "Jeff Duncan",
+      "chamber": "House",
+      "party": "R",
+      "state": "SC"
+    },
+    {
       "bioguide_id": "A000367",
       "name": "Justin Amash",
       "chamber": "House",
@@ -3877,6 +3884,13 @@
       "chamber": "Senate",
       "party": "R",
       "state": "OK"
+    },
+    {
+      "bioguide_id": "E000285",
+      "name": "Michael B. Enzi",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "WY"
     },
     {
       "bioguide_id": "B001248",
