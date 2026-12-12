@@ -359,16 +359,10 @@
       "copycat_alpha": null,
       "trades": 0,
       "avg_hold_days": null,
-      "avg_filing_lag": 466.0,
-      "late_filings": 1,
-      "filings": 1,
-      "badges": [
-        {
-          "id": "fashionably_late",
-          "name": "Fashionably Late",
-          "blurb": "Highest average gap between the trade and the filing."
-        }
-      ],
+      "avg_filing_lag": null,
+      "late_filings": 0,
+      "filings": 0,
+      "badges": [],
       "excluded_options": 0,
       "excluded_non_stock": 2,
       "excluded_unknown": 10,
