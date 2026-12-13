@@ -3795,6 +3795,13 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "G000563",
+      "name": "Bob Gibbs",
+      "chamber": "House",
+      "party": "R",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "B001286",
       "name": "Cheri Bustos",
       "chamber": "House",
@@ -3872,6 +3879,13 @@
       "state": "IN"
     },
     {
+      "bioguide_id": "G000359",
+      "name": "Lindsey Graham",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "SC"
+    },
+    {
       "bioguide_id": "C001104",
       "name": "Madison Cawthorn",
       "chamber": "House",
@@ -3907,11 +3921,25 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "G000061",
+      "name": "Mike Garcia",
+      "chamber": "House",
+      "party": "R",
+      "state": "CA"
+    },
+    {
       "bioguide_id": "B001274",
       "name": "Mo Brooks",
       "chamber": "House",
       "party": "R",
       "state": "AL"
+    },
+    {
+      "bioguide_id": "G000551",
+      "name": "Ra\u00fal M. Grijalva",
+      "chamber": "House",
+      "party": "D",
+      "state": "AZ"
     },
     {
       "bioguide_id": "C001070",
