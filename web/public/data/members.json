@@ -3781,6 +3781,13 @@
       "state": "OK"
     },
     {
+      "bioguide_id": "G000588",
+      "name": "Anthony Gonzalez",
+      "chamber": "House",
+      "party": "R",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "C000141",
       "name": "Benjamin L. Cardin",
       "chamber": "Senate",
@@ -3830,11 +3837,25 @@
       "state": "OR"
     },
     {
+      "bioguide_id": "G000577",
+      "name": "Garret Graves",
+      "chamber": "House",
+      "party": "R",
+      "state": "LA"
+    },
+    {
       "bioguide_id": "C001078",
       "name": "Gerald E. Connolly",
       "chamber": "House",
       "party": "D",
       "state": "VA"
+    },
+    {
+      "bioguide_id": "G000584",
+      "name": "Greg Gianforte",
+      "chamber": "House",
+      "party": "R",
+      "state": "MT"
     },
     {
       "bioguide_id": "D000615",
@@ -3900,11 +3921,25 @@
       "state": "GA"
     },
     {
+      "bioguide_id": "G000590",
+      "name": "Mark E. Green",
+      "chamber": "House",
+      "party": "R",
+      "state": "TN"
+    },
+    {
       "bioguide_id": "M001190",
       "name": "Markwayne Mullin",
       "chamber": "Senate",
       "party": "R",
       "state": "OK"
+    },
+    {
+      "bioguide_id": "G000578",
+      "name": "Matt Gaetz",
+      "chamber": "House",
+      "party": "R",
+      "state": "FL"
     },
     {
       "bioguide_id": "E000285",
@@ -3919,6 +3954,13 @@
       "chamber": "House",
       "party": "R",
       "state": "TX"
+    },
+    {
+      "bioguide_id": "G000579",
+      "name": "Mike Gallagher",
+      "chamber": "House",
+      "party": "R",
+      "state": "WI"
     },
     {
       "bioguide_id": "G000061",
