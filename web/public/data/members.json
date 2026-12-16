@@ -1828,13 +1828,6 @@
       "state": "MD"
     },
     {
-      "bioguide_id": "H001104",
-      "name": "Jon Husted",
-      "chamber": "Senate",
-      "party": "R",
-      "state": "OH"
-    },
-    {
       "bioguide_id": "O000174",
       "name": "Jon Ossoff",
       "chamber": "Senate",
@@ -3809,6 +3802,13 @@
       "state": "OH"
     },
     {
+      "bioguide_id": "H001038",
+      "name": "Brian Higgins",
+      "chamber": "House",
+      "party": "D",
+      "state": "NY"
+    },
+    {
       "bioguide_id": "B001286",
       "name": "Cheri Bustos",
       "chamber": "House",
@@ -3844,6 +3844,13 @@
       "state": "LA"
     },
     {
+      "bioguide_id": "H001065",
+      "name": "George Holding",
+      "chamber": "House",
+      "party": "R",
+      "state": "NC"
+    },
+    {
       "bioguide_id": "C001078",
       "name": "Gerald E. Connolly",
       "chamber": "House",
@@ -3863,6 +3870,13 @@
       "chamber": "House",
       "party": "R",
       "state": "SC"
+    },
+    {
+      "bioguide_id": "H001104",
+      "name": "Jon Husted",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OH"
     },
     {
       "bioguide_id": "A000367",
