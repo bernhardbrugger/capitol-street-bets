@@ -3816,6 +3816,13 @@
       "state": "IL"
     },
     {
+      "bioguide_id": "J000020",
+      "name": "Chris Jacobs",
+      "chamber": "House",
+      "party": "R",
+      "state": "NY"
+    },
+    {
       "bioguide_id": "A000378",
       "name": "Cynthia Axne",
       "chamber": "House",
@@ -3865,11 +3872,25 @@
       "state": "MT"
     },
     {
+      "bioguide_id": "I000024",
+      "name": "James M. Inhofe",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OK"
+    },
+    {
       "bioguide_id": "D000615",
       "name": "Jeff Duncan",
       "chamber": "House",
       "party": "R",
       "state": "SC"
+    },
+    {
+      "bioguide_id": "H001088",
+      "name": "Jim Hagedorn",
+      "chamber": "House",
+      "party": "R",
+      "state": "MN"
     },
     {
       "bioguide_id": "H001104",
@@ -4045,6 +4066,13 @@
       "chamber": "Senate",
       "party": "D",
       "state": "DE"
+    },
+    {
+      "bioguide_id": "H001074",
+      "name": "Trey Hollingsworth",
+      "chamber": "House",
+      "party": "R",
+      "state": "IN"
     },
     {
       "bioguide_id": "C001049",
