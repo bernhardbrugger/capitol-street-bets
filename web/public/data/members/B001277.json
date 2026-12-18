@@ -6,7 +6,7 @@
   "party": "D",
   "state": "CT",
   "district": null,
-  "years_in_service": 15.9,
+  "years_in_service": 16.0,
   "curves": {
     "30d": [],
     "90d": [],
@@ -1288,7 +1288,7 @@
       "benchmark": null,
       "copycat_return": null,
       "copycat_alpha": null,
-      "trades": 12,
+      "trades": 7,
       "avg_hold_days": null,
       "avg_filing_lag": 35.5,
       "late_filings": 0,
