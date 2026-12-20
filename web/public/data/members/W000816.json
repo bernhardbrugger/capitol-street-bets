@@ -6,33 +6,33 @@
   "party": "R",
   "state": "TX",
   "district": "25",
-  "years_in_service": 13.9,
+  "years_in_service": 14.0,
   "curves": {
     "30d": [
       {
-        "date": "2026-11-19",
+        "date": "2026-11-20",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-11-27",
-        "member": 101.7524,
-        "spy": 101.7391
+        "date": "2026-11-30",
+        "member": 104.2373,
+        "spy": 106.2495
       },
       {
-        "date": "2026-12-04",
-        "member": 103.0355,
-        "spy": 101.7056
+        "date": "2026-12-07",
+        "member": 104.1864,
+        "spy": 104.5418
       },
       {
-        "date": "2026-12-11",
-        "member": 100.701,
-        "spy": 98.5221
+        "date": "2026-12-14",
+        "member": 101.4952,
+        "spy": 101.1047
       },
       {
         "date": "2026-12-18",
-        "member": 99.7538,
-        "spy": 101.6092
+        "member": 102.1456,
+        "spy": 105.4479
       }
     ],
     "90d": [
@@ -1187,13 +1187,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.002462,
-      "alpha": -0.018555,
-      "benchmark": 0.016092,
-      "copycat_return": -0.005176,
-      "copycat_alpha": -0.021268,
+      "return": 0.021456,
+      "alpha": -0.033023,
+      "benchmark": 0.054479,
+      "copycat_return": 0.019086,
+      "copycat_alpha": -0.035393,
       "trades": 0,
-      "avg_hold_days": 362.0,
+      "avg_hold_days": 363.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -1202,11 +1202,6 @@
           "id": "market_beat_you",
           "name": "The Market Beat You",
           "blurb": "Negative alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
         }
       ],
       "excluded_options": 0,
@@ -1222,21 +1217,21 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.046624,
-      "alpha": -0.001593,
-      "benchmark": -0.045031,
-      "copycat_return": -0.051582,
-      "copycat_alpha": -0.00655,
+      "return": -0.050715,
+      "alpha": 0.008897,
+      "benchmark": -0.059612,
+      "copycat_return": -0.055789,
+      "copycat_alpha": 0.003823,
       "trades": 0,
-      "avg_hold_days": 362.0,
+      "avg_hold_days": 363.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
       "badges": [
         {
-          "id": "market_beat_you",
-          "name": "The Market Beat You",
-          "blurb": "Negative alpha versus SPY over the same holding periods."
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
         },
         {
           "id": "index_hugger",
@@ -1263,7 +1258,7 @@
       "copycat_return": 0.006411,
       "copycat_alpha": 0.032324,
       "trades": 0,
-      "avg_hold_days": 362.0,
+      "avg_hold_days": 363.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -1282,9 +1277,9 @@
     },
     "12m": {
       "rank": 31,
-      "previous_rank": 32,
-      "rank_change": 1,
-      "streak": 1,
+      "previous_rank": 31,
+      "rank_change": 0,
+      "streak": 0,
       "on_fire": false,
       "benched": false,
       "return": 0.013952,
@@ -1293,7 +1288,7 @@
       "copycat_return": -0.003453,
       "copycat_alpha": -0.054231,
       "trades": 4,
-      "avg_hold_days": 362.0,
+      "avg_hold_days": 363.0,
       "avg_filing_lag": 24.0,
       "late_filings": 0,
       "filings": 4,
@@ -1322,9 +1317,9 @@
     },
     "all": {
       "rank": 47,
-      "previous_rank": 49,
-      "rank_change": 2,
-      "streak": 1,
+      "previous_rank": 47,
+      "rank_change": 0,
+      "streak": 0,
       "on_fire": false,
       "benched": false,
       "return": 0.013952,
@@ -1333,7 +1328,7 @@
       "copycat_return": -0.003453,
       "copycat_alpha": -0.054231,
       "trades": 4,
-      "avg_hold_days": 362.0,
+      "avg_hold_days": 363.0,
       "avg_filing_lag": 717.2,
       "late_filings": 16,
       "filings": 20,

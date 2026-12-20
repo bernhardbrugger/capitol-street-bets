@@ -3781,6 +3781,13 @@
       "state": "OK"
     },
     {
+      "bioguide_id": "L000579",
+      "name": "Alan S. Lowenthal",
+      "chamber": "House",
+      "party": "D",
+      "state": "CA"
+    },
+    {
       "bioguide_id": "G000588",
       "name": "Anthony Gonzalez",
       "chamber": "House",
@@ -3802,6 +3809,20 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "L000576",
+      "name": "Billy Long",
+      "chamber": "House",
+      "party": "R",
+      "state": "MO"
+    },
+    {
+      "bioguide_id": "L000569",
+      "name": "Blaine Luetkemeyer",
+      "chamber": "House",
+      "party": "R",
+      "state": "MO"
+    },
+    {
       "bioguide_id": "G000563",
       "name": "Bob Gibbs",
       "chamber": "House",
@@ -3811,6 +3832,13 @@
     {
       "bioguide_id": "H001038",
       "name": "Brian Higgins",
+      "chamber": "House",
+      "party": "D",
+      "state": "NY"
+    },
+    {
+      "bioguide_id": "M000087",
+      "name": "Carolyn B. Maloney",
       "chamber": "House",
       "party": "D",
       "state": "NY"
@@ -3844,11 +3872,32 @@
       "state": "NC"
     },
     {
+      "bioguide_id": "L000589",
+      "name": "Debbie Lesko",
+      "chamber": "House",
+      "party": "R",
+      "state": "AZ"
+    },
+    {
+      "bioguide_id": "L000564",
+      "name": "Doug Lamborn",
+      "chamber": "House",
+      "party": "R",
+      "state": "CO"
+    },
+    {
       "bioguide_id": "B000574",
       "name": "Earl Blumenauer",
       "chamber": "House",
       "party": "D",
       "state": "OR"
+    },
+    {
+      "bioguide_id": "L000591",
+      "name": "Elaine G. Luria",
+      "chamber": "House",
+      "party": "D",
+      "state": "VA"
     },
     {
       "bioguide_id": "G000577",
@@ -3940,6 +3989,13 @@
       "chamber": "House",
       "party": "R",
       "state": "TX"
+    },
+    {
+      "bioguide_id": "L000594",
+      "name": "Kelly Loeffler",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "GA"
     },
     {
       "bioguide_id": "B001297",
