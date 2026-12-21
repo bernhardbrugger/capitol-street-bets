@@ -7,7 +7,7 @@ The only league where everyone files late.
 ## Current standings
 
 <!-- LEADERBOARD:START -->
-**Top 10, last 12 months** (as of 2026-12-20)
+**Top 10, last 12 months** (as of 2026-12-21)
 
 | # | | Member | Seat | Return | Alpha vs S&P | Copycat | Trades |
 |---:|:---:|---|---|---:|---:|---:|---:|
@@ -32,7 +32,7 @@ The only league where everyone files late.
 | 4 | [**HD**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=HD) | 35 | 13 | 15 / 20 | ~$610K | -3.7% |
 | 5 | [**BSX**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=BSX) | 32 | 6 | 15 / 17 | ~$537K | -52.9% |
 
-Members loaded so far: **538 of 538** seated. Updated 2026-12-20. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
+Members loaded so far: **538 of 538** seated. Updated 2026-12-21. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
 <!-- LEADERBOARD:END -->
 
 A scoreboard of how members of Congress do with their **publicly disclosed** stock trades: rank arrows, badges, a daily ticker tape, and a head-to-head for anyone deciding who they would rather copy. The tone stays on the numbers. Party is a label on the card, not a punchline.
