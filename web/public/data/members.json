@@ -3256,6 +3256,13 @@
       "state": "SC"
     },
     {
+      "bioguide_id": "B000944",
+      "name": "Sherrod Brown",
+      "chamber": "Senate",
+      "party": "D",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "F000481",
       "name": "Shomari Figures",
       "chamber": "House",
@@ -3816,6 +3823,13 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "P000096",
+      "name": "Bill Pascrell, Jr.",
+      "chamber": "House",
+      "party": "D",
+      "state": "NJ"
+    },
+    {
       "bioguide_id": "L000576",
       "name": "Billy Long",
       "chamber": "House",
@@ -3891,6 +3905,13 @@
       "chamber": "House",
       "party": "R",
       "state": "WV"
+    },
+    {
+      "bioguide_id": "P000523",
+      "name": "David E. Price",
+      "chamber": "House",
+      "party": "D",
+      "state": "NC"
     },
     {
       "bioguide_id": "L000589",
@@ -4068,6 +4089,13 @@
       "state": "NC"
     },
     {
+      "bioguide_id": "N000192",
+      "name": "Marie Newman",
+      "chamber": "House",
+      "party": "D",
+      "state": "IL"
+    },
+    {
       "bioguide_id": "G000596",
       "name": "Marjorie Taylor Greene",
       "chamber": "House",
@@ -4145,6 +4173,13 @@
       "state": "AZ"
     },
     {
+      "bioguide_id": "P000449",
+      "name": "Rob Portman",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OH"
+    },
+    {
       "bioguide_id": "C001070",
       "name": "Robert P. Casey, Jr.",
       "chamber": "Senate",
@@ -4206,6 +4241,13 @@
       "chamber": "House",
       "party": "D",
       "state": "NJ"
+    },
+    {
+      "bioguide_id": "O000171",
+      "name": "Tom O\u2019Halleran",
+      "chamber": "House",
+      "party": "D",
+      "state": "AZ"
     },
     {
       "bioguide_id": "H001074",
