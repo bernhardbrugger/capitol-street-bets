@@ -7,32 +7,32 @@ The only league where everyone files late.
 ## Current standings
 
 <!-- LEADERBOARD:START -->
-**Top 10, last 12 months** (as of 2026-12-23)
+**Top 10, last 12 months** (as of 2026-12-24)
 
 | # | | Member | Seat | Return | Alpha vs S&P | Copycat | Trades |
 |---:|:---:|---|---|---:|---:|---:|---:|
-| 1 | ▲2 | [Laurel M. Lee](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000597) | R-FL · H | +66.4% | **+60.5%** | +66.4% | 5 |
-| 2 | ▼1 | [Michael Guest](https://bernhardbrugger.github.io/capitol-street-bets/#/member/G000591) | R-MS · H | +50.3% | **+44.4%** | +50.3% | 4 |
-| 3 | ▼1 | [Nancy Pelosi](https://bernhardbrugger.github.io/capitol-street-bets/#/member/P000197) | D-CA · H | +39.8% | **+36.4%** | +39.2% | 16 |
-| 4 | ▬ | [Ed Case](https://bernhardbrugger.github.io/capitol-street-bets/#/member/C001055) | D-HI · H | +23.2% | **+19.5%** | +27.0% | 3 |
-| 5 | ▬ | [John W. Hickenlooper](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H000273) | D-CO · S | +20.9% | **+15.2%** | +18.3% | 5 |
-| 6 | ▲1 | [Julia Letlow](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000595) | R-LA · H | +18.1% | **+12.8%** | +9.4% | 33 |
-| 7 | ▲1 | [John Fetterman](https://bernhardbrugger.github.io/capitol-street-bets/#/member/F000479) | D-PA · S | +25.1% | **+11.9%** | +19.1% | 8 |
-| 8 | ▲2 | [Robert E. Latta](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000566) | R-OH · H | +13.6% | **+11.2%** | +13.3% | 5 |
-| 9 | ▲2 | [Kevin Hern](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H001082) | R-OK · S | +13.4% | **+11.0%** | +21.0% | 162 |
-| 10 | ▼4 | [Dwight Evans](https://bernhardbrugger.github.io/capitol-street-bets/#/member/E000296) | D-PA · H | +16.4% | **+10.5%** | +20.3% | 7 |
+| 1 | ▲1 | [Michael Guest](https://bernhardbrugger.github.io/capitol-street-bets/#/member/G000591) | R-MS · H | +52.1% | **+45.7%** | +52.1% | 4 |
+| 2 | ▼1 | [Laurel M. Lee](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000597) | R-FL · H | +46.9% | **+40.6%** | +46.9% | 5 |
+| 3 | ▬ | [Nancy Pelosi](https://bernhardbrugger.github.io/capitol-street-bets/#/member/P000197) | D-CA · H | +42.9% | **+38.9%** | +42.1% | 16 |
+| 4 | ▬ | [Ed Case](https://bernhardbrugger.github.io/capitol-street-bets/#/member/C001055) | D-HI · H | +23.1% | **+18.8%** | +27.3% | 3 |
+| 5 | ▬ | [John W. Hickenlooper](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H000273) | D-CO · S | +22.0% | **+15.6%** | +19.3% | 5 |
+| 6 | ▬ | [Julia Letlow](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000595) | R-LA · H | +18.2% | **+12.4%** | +10.1% | 33 |
+| 7 | ▲3 | [Dwight Evans](https://bernhardbrugger.github.io/capitol-street-bets/#/member/E000296) | D-PA · H | +18.3% | **+12.0%** | +22.2% | 7 |
+| 8 | ▬ | [Robert E. Latta](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000566) | R-OH · H | +14.6% | **+11.6%** | +14.2% | 5 |
+| 9 | ▼2 | [John Fetterman](https://bernhardbrugger.github.io/capitol-street-bets/#/member/F000479) | D-PA · S | +25.2% | **+11.2%** | +19.2% | 8 |
+| 10 | ▼1 | [Kevin Hern](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H001082) | R-OK · S | +13.6% | **+11.1%** | +21.3% | 161 |
 
 **Most traded stocks, last 12 months**
 
 | # | Ticker | Trades | Members | Buys / sells | Est. volume | Move |
 |---:|---|---:|---:|---:|---:|---:|
 | 1 | [**MSFT**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=MSFT) | 59 | 24 | 34 / 25 | ~$1.4M | -5.7% |
-| 2 | [**NVDA**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=NVDA) | 47 | 18 | 20 / 27 | ~$4.5M | -28.7% |
-| 3 | [**AAPL**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=AAPL) | 40 | 23 | 16 / 24 | ~$31.6M | +25.4% |
-| 4 | [**HD**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=HD) | 35 | 13 | 15 / 20 | ~$610K | -4.2% |
-| 5 | [**BSX**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=BSX) | 32 | 6 | 15 / 17 | ~$537K | -52.3% |
+| 2 | [**NVDA**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=NVDA) | 47 | 18 | 20 / 27 | ~$4.5M | -25.3% |
+| 3 | [**AAPL**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=AAPL) | 40 | 23 | 16 / 24 | ~$31.6M | +25.1% |
+| 4 | [**HD**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=HD) | 35 | 13 | 15 / 20 | ~$610K | -4.6% |
+| 5 | [**BSX**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=BSX) | 32 | 6 | 15 / 17 | ~$537K | -51.6% |
 
-Members loaded so far: **539 of 539** seated. Updated 2026-12-23. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
+Members loaded so far: **539 of 539** seated. Updated 2026-12-24. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
 <!-- LEADERBOARD:END -->
 
 A scoreboard of how members of Congress do with their **publicly disclosed** stock trades: rank arrows, badges, a daily ticker tape, and a head-to-head for anyone deciding who they would rather copy. The tone stays on the numbers. Party is a label on the card, not a punchline.

@@ -3914,6 +3914,20 @@
       "state": "NC"
     },
     {
+      "bioguide_id": "P000612",
+      "name": "David Perdue",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "GA"
+    },
+    {
+      "bioguide_id": "P000616",
+      "name": "Dean Phillips",
+      "chamber": "House",
+      "party": "D",
+      "state": "MN"
+    },
+    {
       "bioguide_id": "L000589",
       "name": "Debbie Lesko",
       "chamber": "House",
@@ -3933,6 +3947,13 @@
       "chamber": "House",
       "party": "D",
       "state": "OR"
+    },
+    {
+      "bioguide_id": "P000593",
+      "name": "Ed Perlmutter",
+      "chamber": "House",
+      "party": "D",
+      "state": "CO"
     },
     {
       "bioguide_id": "L000591",
