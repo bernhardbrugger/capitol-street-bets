@@ -3970,6 +3970,13 @@
       "state": "VA"
     },
     {
+      "bioguide_id": "R000607",
+      "name": "Francis Rooney",
+      "chamber": "House",
+      "party": "R",
+      "state": "FL"
+    },
+    {
       "bioguide_id": "G000577",
       "name": "Garret Graves",
       "chamber": "House",
@@ -3996,6 +4003,13 @@
       "chamber": "House",
       "party": "R",
       "state": "MT"
+    },
+    {
+      "bioguide_id": "R000616",
+      "name": "Harley Rouda",
+      "chamber": "House",
+      "party": "D",
+      "state": "CA"
     },
     {
       "bioguide_id": "I000024",
@@ -4283,6 +4297,13 @@
       "chamber": "House",
       "party": "D",
       "state": "AZ"
+    },
+    {
+      "bioguide_id": "R000597",
+      "name": "Tom Rice",
+      "chamber": "House",
+      "party": "R",
+      "state": "SC"
     },
     {
       "bioguide_id": "H001074",
