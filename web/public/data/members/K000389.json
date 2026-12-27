@@ -57734,26 +57734,21 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": 0.045606,
-      "alpha": 0.012775,
-      "benchmark": 0.032831,
-      "copycat_return": 0.045764,
-      "copycat_alpha": 0.012933,
+      "return": -0.003954,
+      "alpha": -0.020307,
+      "benchmark": 0.016353,
+      "copycat_return": -0.003792,
+      "copycat_alpha": -0.020145,
       "trades": 0,
-      "avg_hold_days": 207.6,
+      "avg_hold_days": 208.6,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
       "badges": [
         {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "index_hugger",
-          "name": "Index Hugger",
-          "blurb": "Alpha landed within 2 percentage points of the S&P."
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
         }
       ],
       "excluded_options": 0,
@@ -57769,13 +57764,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.124473,
-      "alpha": -0.085195,
-      "benchmark": -0.039279,
-      "copycat_return": -0.127571,
-      "copycat_alpha": -0.088438,
+      "return": -0.091634,
+      "alpha": -0.059401,
+      "benchmark": -0.032233,
+      "copycat_return": -0.094527,
+      "copycat_alpha": -0.062213,
       "trades": 3,
-      "avg_hold_days": 189.8,
+      "avg_hold_days": 190.7,
       "avg_filing_lag": 26.6,
       "late_filings": 0,
       "filings": 11,
@@ -57810,7 +57805,7 @@
       "copycat_return": -0.029578,
       "copycat_alpha": -0.038324,
       "trades": 18,
-      "avg_hold_days": 128.8,
+      "avg_hold_days": 129.2,
       "avg_filing_lag": 24.8,
       "late_filings": 0,
       "filings": 25,
@@ -57824,11 +57819,6 @@
           "id": "punctual_pro",
           "name": "Punctual Pro",
           "blurb": "Every filing in this window landed inside 45 days."
-        },
-        {
-          "id": "paper_hands",
-          "name": "Paper Hands",
-          "blurb": "Shortest average holding period on the board."
         }
       ],
       "excluded_options": 0,
@@ -57838,9 +57828,9 @@
       "uncopyable": 5
     },
     "12m": {
-      "rank": 46,
+      "rank": 47,
       "previous_rank": 46,
-      "rank_change": 0,
+      "rank_change": -1,
       "streak": 0,
       "on_fire": false,
       "benched": false,
@@ -57850,7 +57840,7 @@
       "copycat_return": -0.116914,
       "copycat_alpha": -0.180817,
       "trades": 47,
-      "avg_hold_days": 102.4,
+      "avg_hold_days": 102.7,
       "avg_filing_lag": 23.0,
       "late_filings": 0,
       "filings": 47,
@@ -57864,11 +57854,6 @@
           "id": "punctual_pro",
           "name": "Punctual Pro",
           "blurb": "Every filing in this window landed inside 45 days."
-        },
-        {
-          "id": "paper_hands",
-          "name": "Paper Hands",
-          "blurb": "Shortest average holding period on the board."
         }
       ],
       "excluded_options": 0,
@@ -57878,9 +57863,9 @@
       "uncopyable": 5
     },
     "all": {
-      "rank": 63,
+      "rank": 64,
       "previous_rank": 63,
-      "rank_change": 0,
+      "rank_change": -1,
       "streak": 0,
       "on_fire": false,
       "benched": false,
@@ -57890,7 +57875,7 @@
       "copycat_return": -0.116914,
       "copycat_alpha": -0.180817,
       "trades": 47,
-      "avg_hold_days": 102.4,
+      "avg_hold_days": 102.7,
       "avg_filing_lag": 23.0,
       "late_filings": 0,
       "filings": 47,

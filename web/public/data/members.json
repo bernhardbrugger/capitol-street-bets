@@ -4040,6 +4040,13 @@
       "state": "NC"
     },
     {
+      "bioguide_id": "S001141",
+      "name": "Jeff Sessions",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "AL"
+    },
+    {
       "bioguide_id": "H001088",
       "name": "Jim Hagedorn",
       "chamber": "House",
@@ -4052,6 +4059,13 @@
       "chamber": "Senate",
       "party": "I",
       "state": "WV"
+    },
+    {
+      "bioguide_id": "S001168",
+      "name": "John P. Sarbanes",
+      "chamber": "House",
+      "party": "D",
+      "state": "MD"
     },
     {
       "bioguide_id": "H001104",
@@ -4101,6 +4115,13 @@
       "chamber": "House",
       "party": "R",
       "state": "CO"
+    },
+    {
+      "bioguide_id": "S001180",
+      "name": "Kurt Schrader",
+      "chamber": "House",
+      "party": "D",
+      "state": "OR"
     },
     {
       "bioguide_id": "A000360",

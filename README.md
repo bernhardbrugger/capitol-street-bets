@@ -7,7 +7,7 @@ The only league where everyone files late.
 ## Current standings
 
 <!-- LEADERBOARD:START -->
-**Top 10, last 12 months** (as of 2026-12-26)
+**Top 10, last 12 months** (as of 2026-12-27)
 
 | # | | Member | Seat | Return | Alpha vs S&P | Copycat | Trades |
 |---:|:---:|---|---|---:|---:|---:|---:|
@@ -17,10 +17,10 @@ The only league where everyone files late.
 | 4 | ▬ | [Ed Case](https://bernhardbrugger.github.io/capitol-street-bets/#/member/C001055) | D-HI · H | +24.4% | **+19.3%** | +28.5% | 3 |
 | 5 | ▬ | [John W. Hickenlooper](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H000273) | D-CO · S | +22.7% | **+15.5%** | +20.0% | 5 |
 | 6 | ▬ | [Julia Letlow](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000595) | R-LA · H | +18.4% | **+11.9%** | +10.6% | 33 |
-| 7 | ▲3 | [John Fetterman](https://bernhardbrugger.github.io/capitol-street-bets/#/member/F000479) | D-PA · S | +26.0% | **+11.1%** | +20.0% | 8 |
-| 8 | ▲1 | [Kevin Hern](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H001082) | R-OK · S | +13.8% | **+11.1%** | +21.6% | 161 |
-| 9 | ▼2 | [Dwight Evans](https://bernhardbrugger.github.io/capitol-street-bets/#/member/E000296) | D-PA · H | +17.9% | **+10.9%** | +21.8% | 7 |
-| 10 | ▼2 | [Robert E. Latta](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000566) | R-OH · H | +14.5% | **+10.7%** | +14.2% | 5 |
+| 7 | ▬ | [John Fetterman](https://bernhardbrugger.github.io/capitol-street-bets/#/member/F000479) | D-PA · S | +26.0% | **+11.1%** | +20.0% | 8 |
+| 8 | ▬ | [Kevin Hern](https://bernhardbrugger.github.io/capitol-street-bets/#/member/H001082) | R-OK · S | +13.8% | **+11.1%** | +21.6% | 161 |
+| 9 | ▬ | [Dwight Evans](https://bernhardbrugger.github.io/capitol-street-bets/#/member/E000296) | D-PA · H | +17.9% | **+10.9%** | +21.8% | 7 |
+| 10 | ▬ | [Robert E. Latta](https://bernhardbrugger.github.io/capitol-street-bets/#/member/L000566) | R-OH · H | +14.5% | **+10.7%** | +14.2% | 5 |
 
 **Most traded stocks, last 12 months**
 
@@ -32,7 +32,7 @@ The only league where everyone files late.
 | 4 | [**HD**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=HD) | 34 | 13 | 15 / 19 | ~$602K | -5.0% |
 | 5 | [**BSX**](https://bernhardbrugger.github.io/capitol-street-bets/#/stocks?s=BSX) | 31 | 6 | 15 / 16 | ~$529K | -51.0% |
 
-Members loaded so far: **539 of 539** seated. Updated 2026-12-26. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
+Members loaded so far: **539 of 539** seated. Updated 2026-12-27. [Full board →](https://bernhardbrugger.github.io/capitol-street-bets/)
 <!-- LEADERBOARD:END -->
 
 A scoreboard of how members of Congress do with their **publicly disclosed** stock trades: rank arrows, badges, a daily ticker tape, and a head-to-head for anyone deciding who they would rather copy. The tone stays on the numbers. Party is a label on the card, not a punchline.
