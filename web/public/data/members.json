@@ -3921,6 +3921,13 @@
       "state": "NC"
     },
     {
+      "bioguide_id": "T000483",
+      "name": "David J. Trone",
+      "chamber": "House",
+      "party": "D",
+      "state": "MD"
+    },
+    {
       "bioguide_id": "R000582",
       "name": "David P. Roe",
       "chamber": "House",
@@ -3991,6 +3998,13 @@
       "state": "FL"
     },
     {
+      "bioguide_id": "U000031",
+      "name": "Fred Upton",
+      "chamber": "House",
+      "party": "R",
+      "state": "MI"
+    },
+    {
       "bioguide_id": "G000577",
       "name": "Garret Graves",
       "chamber": "House",
@@ -4024,6 +4038,13 @@
       "chamber": "House",
       "party": "D",
       "state": "CA"
+    },
+    {
+      "bioguide_id": "V000137",
+      "name": "J.D. Vance",
+      "chamber": "Senate",
+      "party": "R",
+      "state": "OH"
     },
     {
       "bioguide_id": "I000024",
@@ -4257,6 +4278,13 @@
       "state": "PA"
     },
     {
+      "bioguide_id": "V000108",
+      "name": "Peter J. Visclosky",
+      "chamber": "House",
+      "party": "D",
+      "state": "IN"
+    },
+    {
       "bioguide_id": "M001186",
       "name": "Peter Meijer",
       "chamber": "House",
@@ -4355,11 +4383,25 @@
       "state": "SC"
     },
     {
+      "bioguide_id": "U000039",
+      "name": "Tom Udall",
+      "chamber": "Senate",
+      "party": "D",
+      "state": "NM"
+    },
+    {
       "bioguide_id": "H001074",
       "name": "Trey Hollingsworth",
       "chamber": "House",
       "party": "R",
       "state": "IN"
+    },
+    {
+      "bioguide_id": "T000479",
+      "name": "Van Taylor",
+      "chamber": "House",
+      "party": "R",
+      "state": "TX"
     },
     {
       "bioguide_id": "C001049",
