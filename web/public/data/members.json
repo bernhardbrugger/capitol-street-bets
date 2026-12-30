@@ -1632,13 +1632,6 @@
       "state": "OH"
     },
     {
-      "bioguide_id": "G000585",
-      "name": "Jimmy Gomez",
-      "chamber": "House",
-      "party": "D",
-      "state": "CA"
-    },
-    {
       "bioguide_id": "P000613",
       "name": "Jimmy Panetta",
       "chamber": "House",
@@ -2099,13 +2092,6 @@
       "chamber": "House",
       "party": "R",
       "state": "FL"
-    },
-    {
-      "bioguide_id": "B000825",
-      "name": "Lauren Boebert",
-      "chamber": "House",
-      "party": "R",
-      "state": "CO"
     },
     {
       "bioguide_id": "U000040",
@@ -3858,6 +3844,13 @@
       "state": "OH"
     },
     {
+      "bioguide_id": "W000828",
+      "name": "Brandon Williams",
+      "chamber": "House",
+      "party": "R",
+      "state": "NY"
+    },
+    {
       "bioguide_id": "H001038",
       "name": "Brian Higgins",
       "chamber": "House",
@@ -4096,6 +4089,13 @@
       "state": "WV"
     },
     {
+      "bioguide_id": "Y000062",
+      "name": "John A. Yarmuth",
+      "chamber": "House",
+      "party": "D",
+      "state": "KY"
+    },
+    {
       "bioguide_id": "S001168",
       "name": "John P. Sarbanes",
       "chamber": "House",
@@ -4236,6 +4236,13 @@
       "state": "TX"
     },
     {
+      "bioguide_id": "W000823",
+      "name": "Michael Waltz",
+      "chamber": "House",
+      "party": "R",
+      "state": "FL"
+    },
+    {
       "bioguide_id": "G000579",
       "name": "Mike Gallagher",
       "chamber": "House",
@@ -4353,6 +4360,13 @@
       "chamber": "House",
       "party": "D",
       "state": "CA"
+    },
+    {
+      "bioguide_id": "Y000065",
+      "name": "Ted S. Yoho",
+      "chamber": "House",
+      "party": "R",
+      "state": "FL"
     },
     {
       "bioguide_id": "C000174",
