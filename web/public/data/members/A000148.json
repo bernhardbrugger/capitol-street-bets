@@ -243,13 +243,7 @@
       "avg_filing_lag": 23.0,
       "late_filings": 0,
       "filings": 1,
-      "badges": [
-        {
-          "id": "fashionably_late",
-          "name": "Fashionably Late",
-          "blurb": "Highest average gap between the trade and the filing."
-        }
-      ],
+      "badges": [],
       "excluded_options": 0,
       "excluded_non_stock": 1,
       "excluded_unknown": 1,
