@@ -10,490 +10,490 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-12-08",
-        "member": 103.2667,
-        "spy": 98.0123
+        "date": "2026-12-09",
+        "member": 101.586,
+        "spy": 98.0903
       },
       {
-        "date": "2026-12-15",
-        "member": 99.3084,
-        "spy": 93.1696
+        "date": "2026-12-16",
+        "member": 98.4775,
+        "spy": 94.2195
       },
       {
-        "date": "2026-12-22",
-        "member": 99.2552,
-        "spy": 98.5996
+        "date": "2026-12-23",
+        "member": 98.145,
+        "spy": 97.423
       },
       {
-        "date": "2026-12-30",
-        "member": 100.1383,
-        "spy": 98.7227
+        "date": "2026-12-31",
+        "member": 97.7779,
+        "spy": 95.9598
       }
     ],
     "90d": [
       {
-        "date": "2026-10-02",
+        "date": "2026-10-05",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-10-09",
-        "member": 102.8021,
-        "spy": 101.1603
+        "date": "2026-10-12",
+        "member": 103.7915,
+        "spy": 100.422
       },
       {
-        "date": "2026-10-16",
-        "member": 109.6322,
-        "spy": 99.1697
+        "date": "2026-10-19",
+        "member": 107.9875,
+        "spy": 98.9223
       },
       {
-        "date": "2026-10-23",
-        "member": 108.2428,
-        "spy": 98.7436
+        "date": "2026-10-26",
+        "member": 107.1552,
+        "spy": 98.7791
       },
       {
-        "date": "2026-10-30",
-        "member": 109.8424,
-        "spy": 98.1914
+        "date": "2026-11-02",
+        "member": 110.7733,
+        "spy": 97.0665
       },
       {
-        "date": "2026-11-06",
-        "member": 111.6988,
-        "spy": 95.5369
+        "date": "2026-11-09",
+        "member": 111.0045,
+        "spy": 97.1426
       },
       {
-        "date": "2026-11-13",
-        "member": 115.8786,
-        "spy": 98.016
+        "date": "2026-11-16",
+        "member": 114.9925,
+        "spy": 95.4984
       },
       {
-        "date": "2026-11-20",
-        "member": 113.2399,
-        "spy": 89.6276
+        "date": "2026-11-23",
+        "member": 110.8311,
+        "spy": 93.2192
       },
       {
-        "date": "2026-11-30",
-        "member": 112.014,
-        "spy": 95.2289
+        "date": "2026-12-01",
+        "member": 108.6348,
+        "spy": 95.3822
       },
       {
-        "date": "2026-12-07",
-        "member": 112.481,
-        "spy": 93.6984
+        "date": "2026-12-08",
+        "member": 112.1836,
+        "spy": 93.4863
       },
       {
-        "date": "2026-12-14",
-        "member": 109.0835,
-        "spy": 90.6177
+        "date": "2026-12-15",
+        "member": 107.8835,
+        "spy": 88.8672
       },
       {
-        "date": "2026-12-21",
-        "member": 108.3246,
-        "spy": 95.0418
-      },
-      {
-        "date": "2026-12-29",
-        "member": 110.5663,
-        "spy": 95.6642
+        "date": "2026-12-22",
+        "member": 107.2844,
+        "spy": 92.8674
       },
       {
         "date": "2026-12-30",
-        "member": 109.8774,
-        "spy": 94.7989
+        "member": 108.239,
+        "spy": 92.9834
+      },
+      {
+        "date": "2026-12-31",
+        "member": 107.2384,
+        "spy": 92.1932
       }
     ],
     "6m": [
       {
-        "date": "2026-07-02",
+        "date": "2026-07-06",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-07-10",
-        "member": 101.3057,
-        "spy": 101.3655
+        "date": "2026-07-13",
+        "member": 105.9147,
+        "spy": 99.7191
       },
       {
-        "date": "2026-07-17",
-        "member": 107.4914,
-        "spy": 99.7999
+        "date": "2026-07-20",
+        "member": 108.7364,
+        "spy": 98.7768
       },
       {
-        "date": "2026-07-24",
-        "member": 114.4795,
-        "spy": 99.2145
+        "date": "2026-07-27",
+        "member": 113.4345,
+        "spy": 98.3774
       },
       {
-        "date": "2026-07-31",
-        "member": 113.3854,
-        "spy": 100.3021
+        "date": "2026-08-03",
+        "member": 113.647,
+        "spy": 100.8505
       },
       {
-        "date": "2026-08-07",
-        "member": 111.6347,
-        "spy": 103.8239
+        "date": "2026-08-10",
+        "member": 117.1137,
+        "spy": 102.8951
       },
       {
-        "date": "2026-08-14",
-        "member": 116.7846,
-        "spy": 104.2375
+        "date": "2026-08-17",
+        "member": 118.3377,
+        "spy": 102.8471
       },
       {
-        "date": "2026-08-21",
-        "member": 120.4391,
-        "spy": 102.8116
+        "date": "2026-08-24",
+        "member": 120.236,
+        "spy": 101.6226
       },
       {
-        "date": "2026-08-28",
-        "member": 114.3118,
-        "spy": 103.299
+        "date": "2026-08-31",
+        "member": 117.9639,
+        "spy": 102.0991
       },
       {
-        "date": "2026-09-04",
-        "member": 115.65,
-        "spy": 103.4217
+        "date": "2026-09-08",
+        "member": 117.4163,
+        "spy": 101.954
       },
       {
-        "date": "2026-09-14",
-        "member": 116.5282,
-        "spy": 102.1715
+        "date": "2026-09-15",
+        "member": 118.5584,
+        "spy": 100.8133
       },
       {
-        "date": "2026-09-21",
-        "member": 114.2924,
-        "spy": 103.8662
+        "date": "2026-09-22",
+        "member": 117.4311,
+        "spy": 102.9416
       },
       {
-        "date": "2026-09-28",
-        "member": 113.9817,
-        "spy": 102.9554
+        "date": "2026-09-29",
+        "member": 116.1561,
+        "spy": 101.9591
       },
       {
-        "date": "2026-10-05",
-        "member": 113.1058,
-        "spy": 104.1953
+        "date": "2026-10-06",
+        "member": 115.26,
+        "spy": 103.9457
       },
       {
-        "date": "2026-10-12",
-        "member": 117.3941,
-        "spy": 104.635
+        "date": "2026-10-13",
+        "member": 120.53,
+        "spy": 103.8016
       },
       {
-        "date": "2026-10-19",
-        "member": 122.1401,
-        "spy": 103.0724
+        "date": "2026-10-20",
+        "member": 125.0511,
+        "spy": 102.6061
       },
       {
-        "date": "2026-10-26",
-        "member": 121.1988,
-        "spy": 102.9231
+        "date": "2026-10-27",
+        "member": 121.9613,
+        "spy": 102.6875
       },
       {
-        "date": "2026-11-02",
-        "member": 125.291,
-        "spy": 101.1387
+        "date": "2026-11-03",
+        "member": 126.8033,
+        "spy": 100.6449
       },
       {
-        "date": "2026-11-09",
-        "member": 125.5525,
-        "spy": 101.218
+        "date": "2026-11-10",
+        "member": 129.6256,
+        "spy": 100.0538
       },
       {
-        "date": "2026-11-16",
-        "member": 130.0631,
-        "spy": 99.5048
+        "date": "2026-11-17",
+        "member": 132.1403,
+        "spy": 97.7217
       },
       {
-        "date": "2026-11-23",
-        "member": 125.3564,
-        "spy": 97.13
+        "date": "2026-11-24",
+        "member": 130.5753,
+        "spy": 95.8992
       },
       {
-        "date": "2026-12-01",
-        "member": 122.8723,
-        "spy": 99.3838
+        "date": "2026-12-02",
+        "member": 126.5091,
+        "spy": 98.5782
       },
       {
-        "date": "2026-12-08",
-        "member": 126.8861,
-        "spy": 97.4083
+        "date": "2026-12-09",
+        "member": 128.5154,
+        "spy": 96.6957
       },
       {
-        "date": "2026-12-15",
-        "member": 122.0224,
-        "spy": 92.5955
+        "date": "2026-12-16",
+        "member": 124.5829,
+        "spy": 92.8799
       },
       {
-        "date": "2026-12-22",
-        "member": 121.9571,
-        "spy": 97.9919
+        "date": "2026-12-23",
+        "member": 124.1623,
+        "spy": 96.0378
       },
       {
-        "date": "2026-12-30",
-        "member": 123.0422,
-        "spy": 98.1143
+        "date": "2026-12-31",
+        "member": 123.698,
+        "spy": 94.5955
       }
     ],
     "12m": [
       {
-        "date": "2025-12-31",
+        "date": "2026-01-02",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-01-08",
-        "member": 102.1356,
-        "spy": 101.113
+        "date": "2026-01-09",
+        "member": 101.598,
+        "spy": 101.5955
       },
       {
-        "date": "2026-01-15",
-        "member": 107.3043,
-        "spy": 101.5134
+        "date": "2026-01-16",
+        "member": 105.903,
+        "spy": 101.2427
       },
       {
-        "date": "2026-01-23",
-        "member": 112.1572,
-        "spy": 101.072
+        "date": "2026-01-26",
+        "member": 109.9389,
+        "spy": 101.3994
       },
       {
-        "date": "2026-01-30",
-        "member": 117.5004,
-        "spy": 101.4738
+        "date": "2026-02-02",
+        "member": 112.8414,
+        "spy": 101.7916
       },
       {
-        "date": "2026-02-06",
-        "member": 123.8574,
-        "spy": 101.2758
+        "date": "2026-02-09",
+        "member": 123.2858,
+        "spy": 101.5779
       },
       {
-        "date": "2026-02-13",
-        "member": 123.3588,
-        "spy": 99.9751
+        "date": "2026-02-17",
+        "member": 119.1928,
+        "spy": 99.9532
       },
       {
-        "date": "2026-02-23",
-        "member": 125.2784,
-        "spy": 100.0689
+        "date": "2026-02-24",
+        "member": 121.6959,
+        "spy": 100.6119
       },
       {
-        "date": "2026-03-02",
-        "member": 128.1536,
-        "spy": 100.654
+        "date": "2026-03-03",
+        "member": 123.7913,
+        "spy": 99.5843
       },
       {
-        "date": "2026-03-09",
-        "member": 125.0125,
-        "spy": 99.4647
+        "date": "2026-03-10",
+        "member": 120.7746,
+        "spy": 99.1232
       },
       {
-        "date": "2026-03-16",
-        "member": 130.6548,
-        "spy": 98.1097
+        "date": "2026-03-17",
+        "member": 129.4823,
+        "spy": 98.1879
       },
       {
-        "date": "2026-03-23",
-        "member": 133.8956,
-        "spy": 96.108
+        "date": "2026-03-24",
+        "member": 134.839,
+        "spy": 95.6102
       },
       {
-        "date": "2026-03-30",
-        "member": 142.488,
-        "spy": 92.6751
+        "date": "2026-03-31",
+        "member": 138.3286,
+        "spy": 95.1945
       },
       {
-        "date": "2026-04-07",
-        "member": 136.2058,
-        "spy": 96.6712
+        "date": "2026-04-08",
+        "member": 127.3706,
+        "spy": 98.9519
       },
       {
-        "date": "2026-04-14",
-        "member": 124.0153,
-        "spy": 101.8389
+        "date": "2026-04-15",
+        "member": 121.4921,
+        "spy": 102.4547
       },
       {
-        "date": "2026-04-21",
-        "member": 123.284,
-        "spy": 103.2496
+        "date": "2026-04-22",
+        "member": 121.8916,
+        "spy": 104.1044
       },
       {
-        "date": "2026-04-28",
-        "member": 125.1122,
-        "spy": 104.3656
+        "date": "2026-04-29",
+        "member": 126.1068,
+        "spy": 104.1586
       },
       {
-        "date": "2026-05-05",
-        "member": 128.702,
-        "spy": 106.1371
+        "date": "2026-05-06",
+        "member": 121.2311,
+        "spy": 107.4154
       },
       {
-        "date": "2026-05-12",
-        "member": 125.1704,
-        "spy": 108.2502
+        "date": "2026-05-13",
+        "member": 123.5793,
+        "spy": 108.6567
       },
       {
-        "date": "2026-05-19",
-        "member": 135.0756,
-        "spy": 107.5977
+        "date": "2026-05-20",
+        "member": 127.4195,
+        "spy": 108.5015
       },
       {
-        "date": "2026-05-27",
-        "member": 122.9018,
-        "spy": 110.051
+        "date": "2026-05-28",
+        "member": 119.8206,
+        "spy": 110.4557
       },
       {
-        "date": "2026-06-03",
-        "member": 126.7492,
-        "spy": 110.6053
+        "date": "2026-06-04",
+        "member": 123.9625,
+        "spy": 110.8201
       },
       {
-        "date": "2026-06-10",
-        "member": 125.162,
-        "spy": 106.3805
+        "date": "2026-06-11",
+        "member": 119.5271,
+        "spy": 107.9907
       },
       {
-        "date": "2026-06-17",
-        "member": 116.952,
-        "spy": 108.6579
+        "date": "2026-06-18",
+        "member": 112.3604,
+        "spy": 109.3052
       },
       {
-        "date": "2026-06-25",
-        "member": 114.3011,
-        "spy": 107.6813
+        "date": "2026-06-26",
+        "member": 111.3249,
+        "spy": 106.707
       },
       {
-        "date": "2026-07-02",
-        "member": 113.9189,
-        "spy": 109.2181
+        "date": "2026-07-06",
+        "member": 111.2434,
+        "spy": 109.9697
       },
       {
-        "date": "2026-07-10",
-        "member": 115.4063,
-        "spy": 110.7095
+        "date": "2026-07-13",
+        "member": 117.8231,
+        "spy": 109.6608
       },
       {
-        "date": "2026-07-17",
-        "member": 122.453,
-        "spy": 108.9996
+        "date": "2026-07-20",
+        "member": 120.9621,
+        "spy": 108.6245
       },
       {
-        "date": "2026-07-24",
-        "member": 130.4138,
-        "spy": 108.3602
+        "date": "2026-07-27",
+        "member": 126.1883,
+        "spy": 108.1854
       },
       {
-        "date": "2026-07-31",
-        "member": 129.1674,
-        "spy": 109.548
+        "date": "2026-08-03",
+        "member": 126.4248,
+        "spy": 110.905
       },
       {
-        "date": "2026-08-07",
-        "member": 127.173,
-        "spy": 113.3945
+        "date": "2026-08-10",
+        "member": 130.2813,
+        "spy": 113.1534
       },
       {
-        "date": "2026-08-14",
-        "member": 133.0397,
-        "spy": 113.8462
+        "date": "2026-08-17",
+        "member": 131.6429,
+        "spy": 113.1007
       },
       {
-        "date": "2026-08-21",
-        "member": 137.2029,
-        "spy": 112.2888
+        "date": "2026-08-24",
+        "member": 133.7546,
+        "spy": 111.754
       },
       {
-        "date": "2026-08-28",
-        "member": 130.2227,
-        "spy": 112.8212
+        "date": "2026-08-31",
+        "member": 131.2271,
+        "spy": 112.2781
       },
       {
-        "date": "2026-09-04",
-        "member": 131.7472,
-        "spy": 112.9552
+        "date": "2026-09-08",
+        "member": 130.6179,
+        "spy": 112.1185
       },
       {
-        "date": "2026-09-14",
-        "member": 132.7476,
-        "spy": 111.5898
+        "date": "2026-09-15",
+        "member": 131.8884,
+        "spy": 110.8641
       },
       {
-        "date": "2026-09-21",
-        "member": 130.2006,
-        "spy": 113.4407
+        "date": "2026-09-22",
+        "member": 130.6343,
+        "spy": 113.2046
       },
       {
-        "date": "2026-09-28",
-        "member": 129.8467,
-        "spy": 112.4459
+        "date": "2026-09-29",
+        "member": 129.216,
+        "spy": 112.1241
       },
       {
-        "date": "2026-10-05",
-        "member": 128.8488,
-        "spy": 113.8001
+        "date": "2026-10-06",
+        "member": 128.2191,
+        "spy": 114.3087
       },
       {
-        "date": "2026-10-12",
-        "member": 133.7341,
-        "spy": 114.2804
+        "date": "2026-10-13",
+        "member": 134.0817,
+        "spy": 114.1503
       },
       {
-        "date": "2026-10-19",
-        "member": 139.1407,
-        "spy": 112.5737
+        "date": "2026-10-20",
+        "member": 139.1111,
+        "spy": 112.8357
       },
       {
-        "date": "2026-10-26",
-        "member": 138.0683,
-        "spy": 112.4107
+        "date": "2026-10-27",
+        "member": 135.6738,
+        "spy": 112.9252
       },
       {
-        "date": "2026-11-02",
-        "member": 142.7301,
-        "spy": 110.4617
+        "date": "2026-11-03",
+        "member": 141.0603,
+        "spy": 110.6789
       },
       {
-        "date": "2026-11-09",
-        "member": 143.028,
-        "spy": 110.5484
+        "date": "2026-11-10",
+        "member": 144.1999,
+        "spy": 110.0289
       },
       {
-        "date": "2026-11-16",
-        "member": 148.1665,
-        "spy": 108.6772
+        "date": "2026-11-17",
+        "member": 146.9973,
+        "spy": 107.4642
       },
       {
-        "date": "2026-11-23",
-        "member": 142.8046,
-        "spy": 106.0835
+        "date": "2026-11-24",
+        "member": 145.2564,
+        "spy": 105.46
       },
       {
-        "date": "2026-12-01",
-        "member": 139.9747,
-        "spy": 108.545
+        "date": "2026-12-02",
+        "member": 140.733,
+        "spy": 108.4062
       },
       {
-        "date": "2026-12-08",
-        "member": 144.5472,
-        "spy": 106.3875
+        "date": "2026-12-09",
+        "member": 142.9649,
+        "spy": 106.3359
       },
       {
-        "date": "2026-12-15",
-        "member": 139.0066,
-        "spy": 101.131
+        "date": "2026-12-16",
+        "member": 138.5903,
+        "spy": 102.1397
       },
       {
-        "date": "2026-12-22",
-        "member": 138.9321,
-        "spy": 107.0249
+        "date": "2026-12-23",
+        "member": 138.1223,
+        "spy": 105.6125
       },
       {
-        "date": "2026-12-30",
-        "member": 140.1683,
-        "spy": 107.1586
+        "date": "2026-12-31",
+        "member": 137.6058,
+        "spy": 104.0264
       }
     ],
     "all": [
@@ -1009,17 +1009,1157 @@
       },
       {
         "date": "2026-12-23",
-        "member": 150.7499,
-        "spy": 121.575
+        "member": 149.5186,
+        "spy": 119.1548
       },
       {
-        "date": "2026-12-30",
-        "member": 151.5875,
-        "spy": 120.7754
+        "date": "2026-12-31",
+        "member": 148.9594,
+        "spy": 117.3653
       }
     ]
   },
   "trades": [
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "XOM",
+      "asset_name": "ExxonMobil Holdings Corporation Common Stock (XOM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "WMT",
+      "asset_name": "Walmart Inc. - Common Stock (WMT) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "WMB",
+      "asset_name": "Williams Companies, Inc. (WMB) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "WELL",
+      "asset_name": "Welltower Inc. Common Stock (WELL) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "V",
+      "asset_name": "Visa Inc. (V) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "ORLY",
+      "asset_name": "O'Reilly Automotive, Inc. - Common Stock (ORLY) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "OGE",
+      "asset_name": "OGE Energy Corp Common Stock (OGE) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "KO",
+      "asset_name": "Coca-Cola Company (KO) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "CVX",
+      "asset_name": "Chevron Corporation Common Stock (CVX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "CSX",
+      "asset_name": "CSX Corporation (CSX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "COST",
+      "asset_name": "Costco Wholesale Corporation - Common Stock (COST) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "CMI",
+      "asset_name": "Cummins Inc. Common Stock (CMI) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-17",
+      "filed_date": "2026-12-22",
+      "lag_days": 5,
+      "late": false,
+      "side": "sell",
+      "symbol": "BOKF",
+      "asset_name": "BOK Financial Corporation - Common Stock (BOKF) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "XOM",
+      "asset_name": "ExxonMobil Holdings Corporation Common Stock (XOM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "STX",
+      "asset_name": "Seagate Technology Holdings PLC - Ordinary Shares (STX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "midpoint": 175000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "PSX",
+      "asset_name": "Phillips 66 Common Stock (PSX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "OKE",
+      "asset_name": "ONEOK, Inc. Common Stock (OKE) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "MSFT",
+      "asset_name": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "LOW",
+      "asset_name": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "JPM",
+      "asset_name": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "ETN",
+      "asset_name": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "CVX",
+      "asset_name": "Chevron Corporation Common Stock (CVX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-15",
+      "filed_date": "2026-12-22",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "ASML",
+      "asset_name": "ASML Holding N.V. - New York Registry Shares (ASML) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-14",
+      "filed_date": "2026-12-22",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "midpoint": 175000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-14",
+      "filed_date": "2026-12-22",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "PWR",
+      "asset_name": "Quanta Services, Inc. Common Stock (PWR) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-14",
+      "filed_date": "2026-12-22",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "LOW",
+      "asset_name": "Lowe's Companies, Inc. Common Stock (LOW) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-14",
+      "filed_date": "2026-12-22",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "JPM",
+      "asset_name": "JP Morgan Chase & Co. Common Stock (JPM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-14",
+      "filed_date": "2026-12-22",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "CMI",
+      "asset_name": "Cummins Inc. Common Stock (CMI) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-11",
+      "filed_date": "2026-12-22",
+      "lag_days": 11,
+      "late": false,
+      "side": "sell",
+      "symbol": "TXN",
+      "asset_name": "Texas Instruments Incorporated - Common Stock (TXN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-12-11",
+      "filed_date": "2026-12-22",
+      "lag_days": 11,
+      "late": false,
+      "side": "sell",
+      "symbol": "INTC",
+      "asset_name": "Intel Corporation - Common Stock (INTC) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "WMT",
+      "asset_name": "Walmart Inc. - Common Stock (WMT) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "WELL",
+      "asset_name": "Welltower Inc. Common Stock (WELL) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "V",
+      "asset_name": "Visa Inc. (V) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "STX",
+      "asset_name": "Seagate Technology Holdings PLC - Ordinary Shares (STX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "OGE",
+      "asset_name": "OGE Energy Corp Common Stock (OGE) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "ETN",
+      "asset_name": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "CVX",
+      "asset_name": "Chevron Corporation Common Stock (CVX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "CSX",
+      "asset_name": "CSX Corporation (CSX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-22",
+      "lag_days": 22,
+      "late": false,
+      "side": "sell",
+      "symbol": "BOKF",
+      "asset_name": "BOK Financial Corporation - Common Stock (BOKF) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "TXN",
+      "asset_name": "Texas Instruments Incorporated - Common Stock (TXN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "TJX",
+      "asset_name": "TJX Companies, Inc. (TJX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "TJX",
+      "asset_name": "TJX Companies, Inc. (TJX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "midpoint": 175000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "INTC",
+      "asset_name": "Intel Corporation - Common Stock (INTC) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "HD",
+      "asset_name": "Home Depot, Inc. (HD) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-27",
+      "filed_date": "2026-12-22",
+      "lag_days": 25,
+      "late": false,
+      "side": "sell",
+      "symbol": "CDNS",
+      "asset_name": "Cadence Design Systems, Inc. - Common Stock (CDNS) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-17",
+      "filed_date": "2026-11-24",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 50001.0,
+      "amount_max": 100000.0,
+      "midpoint": 75000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-17",
+      "filed_date": "2026-11-24",
+      "lag_days": 7,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 50001.0,
+      "amount_max": 100000.0,
+      "midpoint": 75000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-16",
+      "filed_date": "2026-11-24",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "ROK",
+      "asset_name": "Rockwell Automation, Inc. Common Stock (ROK) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 100001.0,
+      "amount_max": 250000.0,
+      "midpoint": 175000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-16",
+      "filed_date": "2026-11-24",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "CMI",
+      "asset_name": "Cummins Inc. Common Stock (CMI) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-11-24",
+      "lag_days": 14,
+      "late": false,
+      "side": "sell",
+      "symbol": "STX",
+      "asset_name": "Seagate Technology Holdings PLC - Ordinary Shares (STX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-11-24",
+      "lag_days": 14,
+      "late": false,
+      "side": "sell",
+      "symbol": "PSX",
+      "asset_name": "Phillips 66 Common Stock (PSX) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-11-24",
+      "lag_days": 14,
+      "late": false,
+      "side": "sell",
+      "symbol": "ETN",
+      "asset_name": "Eaton Corporation, PLC Ordinary Shares (ETN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-11-24",
+      "lag_days": 14,
+      "late": false,
+      "side": "sell",
+      "symbol": "ACLLY",
+      "asset_name": "ACCELLERON INDS U/ADR (ACLLY) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-09",
+      "filed_date": "2026-11-24",
+      "lag_days": 15,
+      "late": false,
+      "side": "sell",
+      "symbol": "INTC",
+      "asset_name": "Intel Corporation - Common Stock (INTC) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-09",
+      "filed_date": "2026-11-24",
+      "lag_days": 15,
+      "late": false,
+      "side": "sell",
+      "symbol": "ASML",
+      "asset_name": "ASML Holding N.V. - New York Registry Shares (ASML) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-11-06",
+      "filed_date": "2026-11-24",
+      "lag_days": 18,
+      "late": false,
+      "side": "buy",
+      "symbol": "",
+      "asset_name": "MARSHALL CNTY OKLA EDL FACS AUTH EDL 05.00000% 09/01/2031 [GS]",
+      "asset_type_code": "GS",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": false,
+      "exclude_reason": "unknown",
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
+    {
+      "transaction_date": "2026-10-27",
+      "filed_date": "2026-11-24",
+      "lag_days": 28,
+      "late": false,
+      "side": "sell",
+      "symbol": "",
+      "asset_name": "ROYAL BK CDA MTN ZERO CPN 0.00000% 01/10/2031 [CS]",
+      "asset_type_code": "CS",
+      "amount_min": 250001.0,
+      "amount_max": 500000.0,
+      "midpoint": 375000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "JOINT",
+      "included": false,
+      "exclude_reason": "unknown",
+      "source_url": null,
+      "disclosure_portal": "https://efdsearch.senate.gov/search/"
+    },
     {
       "transaction_date": "2026-10-23",
       "filed_date": "2026-10-28",
@@ -18408,22 +19548,22 @@
   ],
   "windows": {
     "30d": {
-      "rank": null,
+      "rank": 1,
       "previous_rank": null,
       "rank_change": null,
       "streak": 0,
       "on_fire": false,
-      "benched": true,
-      "return": 0.001383,
-      "alpha": 0.014156,
-      "benchmark": -0.012773,
-      "copycat_return": 0.001383,
-      "copycat_alpha": 0.014156,
-      "trades": 0,
-      "avg_hold_days": 122.0,
-      "avg_filing_lag": null,
+      "benched": false,
+      "return": -0.018715,
+      "alpha": 0.007719,
+      "benchmark": -0.026433,
+      "copycat_return": -0.018715,
+      "copycat_alpha": 0.007719,
+      "trades": 31,
+      "avg_hold_days": 115.5,
+      "avg_filing_lag": 12.5,
       "late_filings": 0,
-      "filings": 0,
+      "filings": 48,
       "badges": [
         {
           "id": "beat_the_market",
@@ -18434,12 +19574,17 @@
           "id": "index_hugger",
           "name": "Index Hugger",
           "blurb": "Alpha landed within 2 percentage points of the S&P."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
         }
       ],
       "excluded_options": 0,
       "excluded_non_stock": 30,
-      "excluded_unknown": 575,
-      "unmatched_sells": 181,
+      "excluded_unknown": 577,
+      "unmatched_sells": 238,
       "uncopyable": 1
     },
     "90d": {
@@ -18449,26 +19594,21 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": 0.098774,
-      "alpha": 0.150785,
-      "benchmark": -0.052011,
-      "copycat_return": 0.098774,
-      "copycat_alpha": 0.150785,
-      "trades": 4,
-      "avg_hold_days": 122.0,
-      "avg_filing_lag": 19.9,
+      "return": 0.083596,
+      "alpha": 0.148965,
+      "benchmark": -0.065369,
+      "copycat_return": 0.083596,
+      "copycat_alpha": 0.148965,
+      "trades": 61,
+      "avg_hold_days": 115.5,
+      "avg_filing_lag": 14.4,
       "late_filings": 0,
-      "filings": 22,
+      "filings": 80,
       "badges": [
         {
           "id": "beat_the_market",
           "name": "Beat the Market",
           "blurb": "Positive alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "tech_bro",
-          "name": "Tech Bro",
-          "blurb": "At least half the midpoint dollars sit in the technology list."
         },
         {
           "id": "punctual_pro",
@@ -18478,62 +19618,27 @@
       ],
       "excluded_options": 0,
       "excluded_non_stock": 30,
-      "excluded_unknown": 575,
-      "unmatched_sells": 181,
+      "excluded_unknown": 577,
+      "unmatched_sells": 238,
       "uncopyable": 1
     },
     "6m": {
       "rank": 4,
-      "previous_rank": 5,
-      "rank_change": 1,
-      "streak": 2,
-      "on_fire": false,
-      "benched": false,
-      "return": 0.081793,
-      "alpha": 0.085349,
-      "benchmark": -0.003556,
-      "copycat_return": 0.128159,
-      "copycat_alpha": 0.135943,
-      "trades": 145,
-      "avg_hold_days": 258.0,
-      "avg_filing_lag": 18.9,
-      "late_filings": 0,
-      "filings": 145,
-      "badges": [
-        {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
-        },
-        {
-          "id": "punctual_pro",
-          "name": "Punctual Pro",
-          "blurb": "Every filing in this window landed inside 45 days."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 30,
-      "excluded_unknown": 575,
-      "unmatched_sells": 181,
-      "uncopyable": 1
-    },
-    "12m": {
-      "rank": 9,
-      "previous_rank": 9,
+      "previous_rank": 4,
       "rank_change": 0,
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": 0.134212,
-      "alpha": 0.106339,
-      "benchmark": 0.027873,
-      "copycat_return": 0.209663,
-      "copycat_alpha": 0.170892,
-      "trades": 161,
-      "avg_hold_days": 258.0,
-      "avg_filing_lag": 18.7,
+      "return": 0.077236,
+      "alpha": 0.084958,
+      "benchmark": -0.007722,
+      "copycat_return": 0.121518,
+      "copycat_alpha": 0.13528,
+      "trades": 203,
+      "avg_hold_days": 220.8,
+      "avg_filing_lag": 17.0,
       "late_filings": 0,
-      "filings": 162,
+      "filings": 203,
       "badges": [
         {
           "id": "beat_the_market",
@@ -18548,27 +19653,62 @@
       ],
       "excluded_options": 0,
       "excluded_non_stock": 30,
-      "excluded_unknown": 575,
-      "unmatched_sells": 181,
+      "excluded_unknown": 577,
+      "unmatched_sells": 238,
+      "uncopyable": 1
+    },
+    "12m": {
+      "rank": 7,
+      "previous_rank": 9,
+      "rank_change": 2,
+      "streak": 1,
+      "on_fire": false,
+      "benched": false,
+      "return": 0.129433,
+      "alpha": 0.105928,
+      "benchmark": 0.023505,
+      "copycat_return": 0.202543,
+      "copycat_alpha": 0.170182,
+      "trades": 219,
+      "avg_hold_days": 220.8,
+      "avg_filing_lag": 17.1,
+      "late_filings": 0,
+      "filings": 220,
+      "badges": [
+        {
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 30,
+      "excluded_unknown": 577,
+      "unmatched_sells": 238,
       "uncopyable": 1
     },
     "all": {
       "rank": 25,
-      "previous_rank": 26,
-      "rank_change": 1,
-      "streak": 1,
+      "previous_rank": 25,
+      "rank_change": 0,
+      "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": 0.11735,
-      "alpha": 0.037402,
-      "benchmark": 0.079947,
-      "copycat_return": 0.174988,
-      "copycat_alpha": 0.056207,
-      "trades": 185,
-      "avg_hold_days": 265.5,
-      "avg_filing_lag": 24.8,
+      "return": 0.113684,
+      "alpha": 0.037088,
+      "benchmark": 0.076597,
+      "copycat_return": 0.170053,
+      "copycat_alpha": 0.055715,
+      "trades": 243,
+      "avg_hold_days": 234.2,
+      "avg_filing_lag": 23.8,
       "late_filings": 31,
-      "filings": 642,
+      "filings": 700,
       "badges": [
         {
           "id": "beat_the_market",
@@ -18578,8 +19718,8 @@
       ],
       "excluded_options": 0,
       "excluded_non_stock": 30,
-      "excluded_unknown": 575,
-      "unmatched_sells": 181,
+      "excluded_unknown": 577,
+      "unmatched_sells": 238,
       "uncopyable": 1
     }
   }

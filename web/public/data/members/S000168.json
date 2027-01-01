@@ -10,233 +10,233 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-12-08",
-        "member": 99.0642,
-        "spy": 98.0123
+        "date": "2026-12-09",
+        "member": 98.468,
+        "spy": 98.0903
       },
       {
-        "date": "2026-12-15",
-        "member": 92.4666,
-        "spy": 93.1696
+        "date": "2026-12-16",
+        "member": 93.3076,
+        "spy": 94.2195
       },
       {
-        "date": "2026-12-22",
-        "member": 96.8406,
-        "spy": 98.5996
+        "date": "2026-12-23",
+        "member": 97.3905,
+        "spy": 99.4018
       },
       {
-        "date": "2026-12-30",
-        "member": 96.8975,
-        "spy": 98.7227
+        "date": "2026-12-31",
+        "member": 96.1249,
+        "spy": 97.9089
       }
     ],
     "90d": [
       {
-        "date": "2026-10-02",
+        "date": "2026-10-05",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-10-09",
-        "member": 100.4109,
-        "spy": 101.1603
+        "date": "2026-10-12",
+        "member": 100.5047,
+        "spy": 100.422
       },
       {
-        "date": "2026-10-16",
-        "member": 96.5973,
-        "spy": 99.1697
+        "date": "2026-10-19",
+        "member": 97.6541,
+        "spy": 98.9223
       },
       {
-        "date": "2026-10-23",
-        "member": 99.2435,
-        "spy": 98.7436
+        "date": "2026-10-26",
+        "member": 100.3411,
+        "spy": 98.8012
       },
       {
-        "date": "2026-10-30",
-        "member": 97.9352,
-        "spy": 98.1914
+        "date": "2026-11-02",
+        "member": 97.4116,
+        "spy": 97.0882
       },
       {
-        "date": "2026-11-06",
-        "member": 92.9452,
-        "spy": 95.5369
+        "date": "2026-11-09",
+        "member": 96.7485,
+        "spy": 97.4031
       },
       {
-        "date": "2026-11-13",
-        "member": 95.3765,
-        "spy": 98.016
+        "date": "2026-11-16",
+        "member": 93.8289,
+        "spy": 95.7531
       },
       {
-        "date": "2026-11-20",
-        "member": 85.2854,
-        "spy": 89.6276
+        "date": "2026-11-23",
+        "member": 89.997,
+        "spy": 93.4678
       },
       {
-        "date": "2026-11-30",
-        "member": 91.3789,
-        "spy": 95.2289
+        "date": "2026-12-01",
+        "member": 93.377,
+        "spy": 95.5994
       },
       {
-        "date": "2026-12-07",
-        "member": 90.9975,
-        "spy": 93.6984
+        "date": "2026-12-08",
+        "member": 92.3717,
+        "spy": 93.6992
       },
       {
-        "date": "2026-12-14",
-        "member": 86.7081,
-        "spy": 90.6177
+        "date": "2026-12-15",
+        "member": 86.3871,
+        "spy": 89.0696
       },
       {
-        "date": "2026-12-21",
-        "member": 90.5211,
-        "spy": 95.0418
-      },
-      {
-        "date": "2026-12-29",
-        "member": 90.4832,
-        "spy": 95.6642
+        "date": "2026-12-22",
+        "member": 90.6407,
+        "spy": 94.2606
       },
       {
         "date": "2026-12-30",
-        "member": 89.7755,
-        "spy": 94.7989
+        "member": 90.7096,
+        "spy": 94.3783
+      },
+      {
+        "date": "2026-12-31",
+        "member": 89.9709,
+        "spy": 93.5763
       }
     ],
     "6m": [
       {
-        "date": "2026-07-02",
+        "date": "2026-07-06",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-07-10",
-        "member": 98.7568,
-        "spy": 101.3655
+        "date": "2026-07-13",
+        "member": 97.5131,
+        "spy": 99.7191
       },
       {
-        "date": "2026-07-17",
-        "member": 94.315,
-        "spy": 99.7999
+        "date": "2026-07-20",
+        "member": 93.5532,
+        "spy": 98.7768
       },
       {
-        "date": "2026-07-24",
-        "member": 93.6729,
-        "spy": 99.2145
+        "date": "2026-07-27",
+        "member": 93.6131,
+        "spy": 98.3774
       },
       {
-        "date": "2026-07-31",
-        "member": 93.7089,
-        "spy": 100.2645
+        "date": "2026-08-03",
+        "member": 95.5786,
+        "spy": 100.7646
       },
       {
-        "date": "2026-08-07",
-        "member": 100.4349,
-        "spy": 103.785
+        "date": "2026-08-10",
+        "member": 99.1465,
+        "spy": 102.7934
       },
       {
-        "date": "2026-08-14",
-        "member": 99.6712,
-        "spy": 104.1963
+        "date": "2026-08-17",
+        "member": 98.5958,
+        "spy": 102.7463
       },
       {
-        "date": "2026-08-21",
-        "member": 96.6175,
-        "spy": 102.8334
+        "date": "2026-08-24",
+        "member": 94.906,
+        "spy": 101.5699
       },
       {
-        "date": "2026-08-28",
-        "member": 96.7405,
-        "spy": 103.3104
+        "date": "2026-08-31",
+        "member": 95.8549,
+        "spy": 102.0462
       },
       {
-        "date": "2026-09-04",
-        "member": 96.8974,
-        "spy": 103.4269
+        "date": "2026-09-08",
+        "member": 95.8082,
+        "spy": 101.8982
       },
       {
-        "date": "2026-09-14",
-        "member": 94.7818,
-        "spy": 102.1882
+        "date": "2026-09-15",
+        "member": 93.5555,
+        "spy": 100.7581
       },
       {
-        "date": "2026-09-21",
-        "member": 95.6756,
-        "spy": 103.8831
+        "date": "2026-09-22",
+        "member": 95.3686,
+        "spy": 102.8853
       },
       {
-        "date": "2026-09-28",
-        "member": 93.7294,
-        "spy": 102.8632
+        "date": "2026-09-29",
+        "member": 93.4466,
+        "spy": 101.7379
       },
       {
-        "date": "2026-10-05",
-        "member": 94.0888,
-        "spy": 104.102
+        "date": "2026-10-06",
+        "member": 94.6122,
+        "spy": 103.7202
       },
       {
-        "date": "2026-10-12",
-        "member": 94.5637,
-        "spy": 104.5413
+        "date": "2026-10-13",
+        "member": 93.7862,
+        "spy": 103.5765
       },
       {
-        "date": "2026-10-19",
-        "member": 91.8816,
-        "spy": 102.9801
+        "date": "2026-10-20",
+        "member": 92.446,
+        "spy": 102.3836
       },
       {
-        "date": "2026-10-26",
-        "member": 94.4098,
-        "spy": 102.854
+        "date": "2026-10-27",
+        "member": 94.5017,
+        "spy": 102.4946
       },
       {
-        "date": "2026-11-02",
-        "member": 91.6535,
-        "spy": 101.0707
+        "date": "2026-11-03",
+        "member": 90.6641,
+        "spy": 100.4558
       },
       {
-        "date": "2026-11-09",
-        "member": 90.8644,
-        "spy": 101.15
+        "date": "2026-11-10",
+        "member": 90.0314,
+        "spy": 100.1414
       },
       {
-        "date": "2026-11-16",
-        "member": 88.1429,
-        "spy": 99.438
+        "date": "2026-11-17",
+        "member": 86.0632,
+        "spy": 97.798
       },
       {
-        "date": "2026-11-23",
-        "member": 84.2317,
-        "spy": 97.0647
+        "date": "2026-11-24",
+        "member": 84.0539,
+        "spy": 95.9741
       },
       {
-        "date": "2026-12-01",
-        "member": 87.6981,
-        "spy": 99.317
+        "date": "2026-12-02",
+        "member": 87.5223,
+        "spy": 98.6067
       },
       {
-        "date": "2026-12-08",
-        "member": 86.8774,
-        "spy": 97.3429
+        "date": "2026-12-09",
+        "member": 86.1814,
+        "spy": 96.7236
       },
       {
-        "date": "2026-12-15",
-        "member": 81.0914,
-        "spy": 92.5333
+        "date": "2026-12-16",
+        "member": 81.6649,
+        "spy": 92.9068
       },
       {
-        "date": "2026-12-22",
-        "member": 84.9274,
-        "spy": 97.9261
+        "date": "2026-12-23",
+        "member": 85.2384,
+        "spy": 98.0169
       },
       {
-        "date": "2026-12-30",
-        "member": 84.9772,
-        "spy": 98.0484
+        "date": "2026-12-31",
+        "member": 84.1307,
+        "spy": 96.5448
       }
     ],
     "12m": [
@@ -407,43 +407,43 @@
       },
       {
         "date": "2026-11-12",
-        "member": 107.2969,
-        "spy": 114.9895
+        "member": 106.8708,
+        "spy": 114.9212
       },
       {
         "date": "2026-11-19",
-        "member": 99.3868,
-        "spy": 108.7246
+        "member": 99.2686,
+        "spy": 108.66
       },
       {
         "date": "2026-11-27",
-        "member": 101.963,
-        "spy": 110.6154
+        "member": 101.8557,
+        "spy": 110.5497
       },
       {
         "date": "2026-12-04",
-        "member": 104.4776,
-        "spy": 110.579
+        "member": 103.8234,
+        "spy": 110.5032
       },
       {
         "date": "2026-12-11",
-        "member": 98.329,
-        "spy": 107.1177
+        "member": 98.2312,
+        "spy": 107.0443
       },
       {
         "date": "2026-12-18",
-        "member": 101.79,
-        "spy": 110.4742
+        "member": 101.568,
+        "spy": 110.3985
       },
       {
         "date": "2026-12-28",
-        "member": 101.2193,
-        "spy": 112.1737
+        "member": 101.2747,
+        "spy": 112.0968
       },
       {
-        "date": "2026-12-30",
-        "member": 100.7833,
-        "spy": 110.8114
+        "date": "2026-12-31",
+        "member": 99.9295,
+        "spy": 109.7944
       }
     ],
     "all": [
@@ -614,47 +614,427 @@
       },
       {
         "date": "2026-11-12",
-        "member": 107.2969,
-        "spy": 114.9895
+        "member": 106.8708,
+        "spy": 114.9212
       },
       {
         "date": "2026-11-19",
-        "member": 99.3868,
-        "spy": 108.7246
+        "member": 99.2686,
+        "spy": 108.66
       },
       {
         "date": "2026-11-27",
-        "member": 101.963,
-        "spy": 110.6154
+        "member": 101.8557,
+        "spy": 110.5497
       },
       {
         "date": "2026-12-04",
-        "member": 104.4776,
-        "spy": 110.579
+        "member": 103.8234,
+        "spy": 110.5032
       },
       {
         "date": "2026-12-11",
-        "member": 98.329,
-        "spy": 107.1177
+        "member": 98.2312,
+        "spy": 107.0443
       },
       {
         "date": "2026-12-18",
-        "member": 101.79,
-        "spy": 110.4742
+        "member": 101.568,
+        "spy": 110.3985
       },
       {
         "date": "2026-12-28",
-        "member": 101.2193,
-        "spy": 112.1737
+        "member": 101.2747,
+        "spy": 112.0968
       },
       {
-        "date": "2026-12-30",
-        "member": 100.7833,
-        "spy": 110.8114
+        "date": "2026-12-31",
+        "member": 99.9295,
+        "spy": 109.7944
       }
     ]
   },
   "trades": [
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-08",
+      "lag_days": 8,
+      "late": false,
+      "side": "buy",
+      "symbol": "NVDA",
+      "asset_name": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-08",
+      "lag_days": 8,
+      "late": false,
+      "side": "buy",
+      "symbol": "META",
+      "asset_name": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-08",
+      "lag_days": 8,
+      "late": false,
+      "side": "sell",
+      "symbol": "GLW",
+      "asset_name": "Corning Incorporated Common Stock (GLW) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-30",
+      "filed_date": "2026-12-08",
+      "lag_days": 8,
+      "late": false,
+      "side": "buy",
+      "symbol": "BEP",
+      "asset_name": "Brookfield Renewable Partners L.P. Limited Partnership Units (BEP) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-11",
+      "filed_date": "2026-12-08",
+      "lag_days": 27,
+      "late": false,
+      "side": "buy",
+      "symbol": "MRVL",
+      "asset_name": "Marvell Technology, Inc. - Common Stock (MRVL) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-12-08",
+      "lag_days": 28,
+      "late": false,
+      "side": "buy",
+      "symbol": "NVDA",
+      "asset_name": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-10",
+      "filed_date": "2026-12-08",
+      "lag_days": 28,
+      "late": false,
+      "side": "buy",
+      "symbol": "NVDA",
+      "asset_name": "NVIDIA Corporation - Common Stock (NVDA) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "PFE",
+      "asset_name": "Pfizer, Inc. Common Stock (PFE) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "PFE",
+      "asset_name": "Pfizer, Inc. Common Stock (PFE) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "MSFT",
+      "asset_name": "Microsoft Corporation - Common Stock (MSFT) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "MMM",
+      "asset_name": "3M Company Common Stock (MMM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "MMM",
+      "asset_name": "3M Company Common Stock (MMM) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "META",
+      "asset_name": "Meta Platforms, Inc. - Class A Common Stock (META) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "GWW",
+      "asset_name": "W.W. Grainger, Inc. Common Stock (GWW) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "GEHC",
+      "asset_name": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "GEHC",
+      "asset_name": "GE HealthCare Technologies Inc. - Common Stock (GEHC) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "AMZN",
+      "asset_name": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "AMZN",
+      "asset_name": "Amazon.com, Inc. - Common Stock (AMZN) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "AAPL",
+      "asset_name": "Apple Inc. - Common Stock (AAPL) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-12-08",
+      "lag_days": 33,
+      "late": false,
+      "side": "buy",
+      "symbol": "AAPL",
+      "asset_name": "Apple Inc. - Common Stock (AAPL) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
     {
       "transaction_date": "2026-10-23",
       "filed_date": "2026-11-05",
@@ -3894,16 +4274,16 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.031025,
-      "alpha": -0.018252,
-      "benchmark": -0.012773,
-      "copycat_return": -0.031033,
-      "copycat_alpha": -0.018259,
+      "return": -0.038751,
+      "alpha": -0.017841,
+      "benchmark": -0.020911,
+      "copycat_return": -0.035381,
+      "copycat_alpha": -0.017241,
       "trades": 0,
-      "avg_hold_days": 213.8,
-      "avg_filing_lag": null,
+      "avg_hold_days": 177.1,
+      "avg_filing_lag": 27.2,
       "late_filings": 0,
-      "filings": 0,
+      "filings": 20,
       "badges": [
         {
           "id": "market_beat_you",
@@ -3914,6 +4294,11 @@
           "id": "index_hugger",
           "name": "Index Hugger",
           "blurb": "Alpha landed within 2 percentage points of the S&P."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
         }
       ],
       "excluded_options": 0,
@@ -3923,22 +4308,22 @@
       "uncopyable": 7
     },
     "90d": {
-      "rank": 14,
-      "previous_rank": 8,
-      "rank_change": -6,
+      "rank": 15,
+      "previous_rank": 14,
+      "rank_change": -1,
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.101409,
-      "alpha": -0.050042,
-      "benchmark": -0.051367,
-      "copycat_return": -0.089566,
-      "copycat_alpha": -0.038639,
-      "trades": 5,
-      "avg_hold_days": 213.9,
-      "avg_filing_lag": 18.0,
+      "return": -0.099281,
+      "alpha": -0.045414,
+      "benchmark": -0.053866,
+      "copycat_return": -0.083548,
+      "copycat_alpha": -0.03236,
+      "trades": 25,
+      "avg_hold_days": 178.6,
+      "avg_filing_lag": 20.7,
       "late_filings": 0,
-      "filings": 47,
+      "filings": 67,
       "badges": [
         {
           "id": "market_beat_you",
@@ -3964,21 +4349,21 @@
     },
     "6m": {
       "rank": 25,
-      "previous_rank": 24,
-      "rank_change": -1,
+      "previous_rank": 25,
+      "rank_change": 0,
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.119031,
-      "alpha": -0.107534,
-      "benchmark": -0.011497,
-      "copycat_return": -0.108686,
-      "copycat_alpha": -0.0941,
-      "trades": 63,
-      "avg_hold_days": 176.3,
-      "avg_filing_lag": 20.8,
+      "return": -0.115847,
+      "alpha": -0.09851,
+      "benchmark": -0.017336,
+      "copycat_return": -0.102301,
+      "copycat_alpha": -0.083636,
+      "trades": 83,
+      "avg_hold_days": 159.4,
+      "avg_filing_lag": 22.2,
       "late_filings": 0,
-      "filings": 75,
+      "filings": 95,
       "badges": [
         {
           "id": "market_beat_you",
@@ -3998,22 +4383,22 @@
       "uncopyable": 7
     },
     "12m": {
-      "rank": 35,
-      "previous_rank": 36,
-      "rank_change": 1,
-      "streak": 2,
+      "rank": 36,
+      "previous_rank": 35,
+      "rank_change": -1,
+      "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.031447,
-      "alpha": -0.077092,
-      "benchmark": 0.045644,
-      "copycat_return": -0.071505,
-      "copycat_alpha": -0.080773,
-      "trades": 126,
-      "avg_hold_days": 165.7,
-      "avg_filing_lag": 23.2,
+      "return": -0.036476,
+      "alpha": -0.070927,
+      "benchmark": 0.034451,
+      "copycat_return": -0.06878,
+      "copycat_alpha": -0.071612,
+      "trades": 146,
+      "avg_hold_days": 151.4,
+      "avg_filing_lag": 23.7,
       "late_filings": 0,
-      "filings": 126,
+      "filings": 146,
       "badges": [
         {
           "id": "market_beat_you",
@@ -4039,16 +4424,16 @@
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": -0.031447,
-      "alpha": -0.077092,
-      "benchmark": 0.045644,
-      "copycat_return": -0.071505,
-      "copycat_alpha": -0.080773,
-      "trades": 126,
-      "avg_hold_days": 165.7,
-      "avg_filing_lag": 25.0,
+      "return": -0.036476,
+      "alpha": -0.070927,
+      "benchmark": 0.034451,
+      "copycat_return": -0.06878,
+      "copycat_alpha": -0.071612,
+      "trades": 146,
+      "avg_hold_days": 151.4,
+      "avg_filing_lag": 25.3,
       "late_filings": 5,
-      "filings": 150,
+      "filings": 170,
       "badges": [
         {
           "id": "market_beat_you",
