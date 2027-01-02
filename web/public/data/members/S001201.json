@@ -16,6 +16,25 @@
   },
   "trades": [
     {
+      "transaction_date": "2026-11-19",
+      "filed_date": "2026-12-03",
+      "lag_days": 14,
+      "late": false,
+      "side": "buy",
+      "symbol": "",
+      "asset_name": "US Treasury Bill [GS]",
+      "asset_type_code": "GS",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": false,
+      "exclude_reason": "non_stock",
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
       "transaction_date": "2026-10-15",
       "filed_date": "2026-11-09",
       "lag_days": 25,
@@ -14685,7 +14704,7 @@
       "filings": 0,
       "badges": [],
       "excluded_options": 0,
-      "excluded_non_stock": 32,
+      "excluded_non_stock": 33,
       "excluded_unknown": 699,
       "unmatched_sells": 8,
       "uncopyable": 0
@@ -14709,7 +14728,7 @@
       "filings": 0,
       "badges": [],
       "excluded_options": 0,
-      "excluded_non_stock": 32,
+      "excluded_non_stock": 33,
       "excluded_unknown": 699,
       "unmatched_sells": 8,
       "uncopyable": 0
@@ -14733,7 +14752,7 @@
       "filings": 0,
       "badges": [],
       "excluded_options": 0,
-      "excluded_non_stock": 32,
+      "excluded_non_stock": 33,
       "excluded_unknown": 699,
       "unmatched_sells": 8,
       "uncopyable": 0
@@ -14757,7 +14776,7 @@
       "filings": 4,
       "badges": [],
       "excluded_options": 0,
-      "excluded_non_stock": 32,
+      "excluded_non_stock": 33,
       "excluded_unknown": 699,
       "unmatched_sells": 8,
       "uncopyable": 0
@@ -14781,7 +14800,7 @@
       "filings": 695,
       "badges": [],
       "excluded_options": 0,
-      "excluded_non_stock": 32,
+      "excluded_non_stock": 33,
       "excluded_unknown": 699,
       "unmatched_sells": 8,
       "uncopyable": 0

@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-12-09",
-        "member": 90.4348,
-        "spy": 98.0903
+        "date": "2026-12-10",
+        "member": 83.7575,
+        "spy": 95.173
       },
       {
-        "date": "2026-12-16",
-        "member": 74.9275,
-        "spy": 94.2195
+        "date": "2026-12-17",
+        "member": 77.994,
+        "spy": 97.2889
       },
       {
-        "date": "2026-12-23",
-        "member": 77.3913,
-        "spy": 99.4018
+        "date": "2026-12-24",
+        "member": 81.4371,
+        "spy": 100.142
       },
       {
         "date": "2026-12-31",
-        "member": 77.1014,
-        "spy": 97.9089
+        "member": 79.6407,
+        "spy": 97.8666
       }
     ],
     "90d": [
@@ -833,13 +833,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.228986,
-      "alpha": -0.208075,
-      "benchmark": -0.020911,
-      "copycat_return": -0.228986,
-      "copycat_alpha": -0.208075,
+      "return": -0.203593,
+      "alpha": -0.182258,
+      "benchmark": -0.021334,
+      "copycat_return": -0.203593,
+      "copycat_alpha": -0.182258,
       "trades": 0,
-      "avg_hold_days": 431.0,
+      "avg_hold_days": 432.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -869,7 +869,7 @@
       "copycat_return": -0.014815,
       "copycat_alpha": 0.045252,
       "trades": 0,
-      "avg_hold_days": 431.0,
+      "avg_hold_days": 432.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -899,7 +899,7 @@
       "copycat_return": -0.087479,
       "copycat_alpha": -0.058786,
       "trades": 0,
-      "avg_hold_days": 431.0,
+      "avg_hold_days": 432.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -924,12 +924,12 @@
       "on_fire": false,
       "benched": true,
       "return": 0.430108,
-      "alpha": 0.369265,
-      "benchmark": 0.060843,
+      "alpha": 0.371206,
+      "benchmark": 0.058902,
       "copycat_return": 0.430108,
-      "copycat_alpha": 0.369265,
+      "copycat_alpha": 0.371206,
       "trades": 0,
-      "avg_hold_days": 431.0,
+      "avg_hold_days": 432.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -959,7 +959,7 @@
       "copycat_return": 0.592814,
       "copycat_alpha": 0.495125,
       "trades": 1,
-      "avg_hold_days": 431.0,
+      "avg_hold_days": 432.0,
       "avg_filing_lag": 25.0,
       "late_filings": 0,
       "filings": 1,

@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-12-09",
-        "member": 94.8127,
-        "spy": 98.0903
+        "date": "2026-12-10",
+        "member": 91.9016,
+        "spy": 95.173
       },
       {
-        "date": "2026-12-16",
-        "member": 87.9384,
-        "spy": 94.2195
+        "date": "2026-12-17",
+        "member": 93.3519,
+        "spy": 97.2889
       },
       {
-        "date": "2026-12-23",
-        "member": 95.5074,
-        "spy": 99.4018
+        "date": "2026-12-24",
+        "member": 97.2853,
+        "spy": 100.142
       },
       {
         "date": "2026-12-31",
-        "member": 92.9812,
-        "spy": 97.9089
+        "member": 93.9113,
+        "spy": 97.8666
       }
     ],
     "90d": [
@@ -941,6 +941,25 @@
   },
   "trades": [
     {
+      "transaction_date": "2026-11-05",
+      "filed_date": "2026-11-18",
+      "lag_days": 13,
+      "late": false,
+      "side": "sell",
+      "symbol": "TPR",
+      "asset_name": "Tapestry, Inc. Common Stock (TPR) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 1001.0,
+      "amount_max": 15000.0,
+      "midpoint": 8000.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
+    {
       "transaction_date": "2026-03-25",
       "filed_date": "2026-04-21",
       "lag_days": 27,
@@ -1025,13 +1044,13 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.070188,
-      "alpha": -0.049277,
-      "benchmark": -0.020911,
-      "copycat_return": -0.069613,
-      "copycat_alpha": -0.048703,
+      "return": -0.060887,
+      "alpha": -0.039553,
+      "benchmark": -0.021334,
+      "copycat_return": -0.060276,
+      "copycat_alpha": -0.038941,
       "trades": 0,
-      "avg_hold_days": 631.0,
+      "avg_hold_days": 632.0,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
@@ -1045,7 +1064,7 @@
       "excluded_options": 0,
       "excluded_non_stock": 0,
       "excluded_unknown": 0,
-      "unmatched_sells": 2,
+      "unmatched_sells": 3,
       "uncopyable": 0
     },
     "90d": {
@@ -1060,71 +1079,11 @@
       "benchmark": -0.060067,
       "copycat_return": -0.226228,
       "copycat_alpha": -0.166161,
-      "trades": 0,
-      "avg_hold_days": 631.0,
-      "avg_filing_lag": null,
+      "trades": 1,
+      "avg_hold_days": 632.0,
+      "avg_filing_lag": 13.0,
       "late_filings": 0,
-      "filings": 0,
-      "badges": [
-        {
-          "id": "market_beat_you",
-          "name": "The Market Beat You",
-          "blurb": "Negative alpha versus SPY over the same holding periods."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 2,
-      "uncopyable": 0
-    },
-    "6m": {
-      "rank": null,
-      "previous_rank": null,
-      "rank_change": null,
-      "streak": 0,
-      "on_fire": false,
-      "benched": true,
-      "return": -0.118553,
-      "alpha": -0.08986,
-      "benchmark": -0.028693,
-      "copycat_return": -0.115312,
-      "copycat_alpha": -0.086619,
-      "trades": 0,
-      "avg_hold_days": 631.0,
-      "avg_filing_lag": null,
-      "late_filings": 0,
-      "filings": 0,
-      "badges": [
-        {
-          "id": "market_beat_you",
-          "name": "The Market Beat You",
-          "blurb": "Negative alpha versus SPY over the same holding periods."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 0,
-      "excluded_unknown": 0,
-      "unmatched_sells": 2,
-      "uncopyable": 0
-    },
-    "12m": {
-      "rank": null,
-      "previous_rank": null,
-      "rank_change": null,
-      "streak": 0,
-      "on_fire": false,
-      "benched": true,
-      "return": -0.043124,
-      "alpha": -0.103967,
-      "benchmark": 0.060843,
-      "copycat_return": -0.038962,
-      "copycat_alpha": -0.099804,
-      "trades": 2,
-      "avg_hold_days": 631.0,
-      "avg_filing_lag": 27.0,
-      "late_filings": 0,
-      "filings": 2,
+      "filings": 1,
       "badges": [
         {
           "id": "market_beat_you",
@@ -1140,31 +1099,66 @@
       "excluded_options": 0,
       "excluded_non_stock": 0,
       "excluded_unknown": 0,
-      "unmatched_sells": 2,
+      "unmatched_sells": 3,
       "uncopyable": 0
     },
-    "all": {
-      "rank": 11,
-      "previous_rank": 11,
-      "rank_change": 0,
+    "6m": {
+      "rank": null,
+      "previous_rank": null,
+      "rank_change": null,
+      "streak": 0,
+      "on_fire": false,
+      "benched": true,
+      "return": -0.118553,
+      "alpha": -0.08986,
+      "benchmark": -0.028693,
+      "copycat_return": -0.115312,
+      "copycat_alpha": -0.086619,
+      "trades": 1,
+      "avg_hold_days": 632.0,
+      "avg_filing_lag": 13.0,
+      "late_filings": 0,
+      "filings": 1,
+      "badges": [
+        {
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 0,
+      "excluded_unknown": 0,
+      "unmatched_sells": 3,
+      "uncopyable": 0
+    },
+    "12m": {
+      "rank": 40,
+      "previous_rank": null,
+      "rank_change": null,
       "streak": 0,
       "on_fire": false,
       "benched": false,
-      "return": 0.512554,
-      "alpha": 0.133527,
-      "benchmark": 0.379027,
-      "copycat_return": 0.348327,
-      "copycat_alpha": 0.107466,
-      "trades": 4,
-      "avg_hold_days": 631.0,
-      "avg_filing_lag": 29.5,
+      "return": -0.048356,
+      "alpha": -0.107258,
+      "benchmark": 0.058902,
+      "copycat_return": -0.044096,
+      "copycat_alpha": -0.102998,
+      "trades": 3,
+      "avg_hold_days": 632.0,
+      "avg_filing_lag": 22.3,
       "late_filings": 0,
-      "filings": 4,
+      "filings": 3,
       "badges": [
         {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
+          "id": "market_beat_you",
+          "name": "The Market Beat You",
+          "blurb": "Negative alpha versus SPY over the same holding periods."
         },
         {
           "id": "one_big_bet",
@@ -1180,7 +1174,42 @@
       "excluded_options": 0,
       "excluded_non_stock": 0,
       "excluded_unknown": 0,
-      "unmatched_sells": 2,
+      "unmatched_sells": 3,
+      "uncopyable": 0
+    },
+    "all": {
+      "rank": 11,
+      "previous_rank": 11,
+      "rank_change": 0,
+      "streak": 0,
+      "on_fire": false,
+      "benched": false,
+      "return": 0.512554,
+      "alpha": 0.133527,
+      "benchmark": 0.379027,
+      "copycat_return": 0.348327,
+      "copycat_alpha": 0.107466,
+      "trades": 5,
+      "avg_hold_days": 632.0,
+      "avg_filing_lag": 26.2,
+      "late_filings": 0,
+      "filings": 5,
+      "badges": [
+        {
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 0,
+      "excluded_unknown": 0,
+      "unmatched_sells": 3,
       "uncopyable": 0
     }
   }

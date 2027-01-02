@@ -10,29 +10,29 @@
   "curves": {
     "30d": [
       {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "member": 100.0,
         "spy": 100.0
       },
       {
-        "date": "2026-12-09",
-        "member": 99.6887,
-        "spy": 98.0903
+        "date": "2026-12-10",
+        "member": 99.1388,
+        "spy": 95.173
       },
       {
-        "date": "2026-12-16",
-        "member": 94.7465,
-        "spy": 94.2195
+        "date": "2026-12-17",
+        "member": 95.7214,
+        "spy": 97.2889
       },
       {
-        "date": "2026-12-23",
-        "member": 98.158,
-        "spy": 99.4018
+        "date": "2026-12-24",
+        "member": 99.7375,
+        "spy": 100.142
       },
       {
         "date": "2026-12-31",
-        "member": 97.7221,
-        "spy": 97.9089
+        "member": 98.3124,
+        "spy": 97.8666
       }
     ],
     "90d": [
@@ -1000,6 +1000,25 @@
     ]
   },
   "trades": [
+    {
+      "transaction_date": "2026-11-23",
+      "filed_date": "2026-12-02",
+      "lag_days": 9,
+      "late": false,
+      "side": "sell",
+      "symbol": "KO",
+      "asset_name": "Coca-Cola Company (KO) [ST]",
+      "asset_type_code": "ST",
+      "amount_min": 15001.0,
+      "amount_max": 50000.0,
+      "midpoint": 32500.5,
+      "midpoint_method": "midpoint",
+      "owner_code": "SELF",
+      "included": true,
+      "exclude_reason": null,
+      "source_url": null,
+      "disclosure_portal": "https://disclosures-clerk.house.gov/FinancialDisclosure"
+    },
     {
       "transaction_date": "2026-07-14",
       "filed_date": "2026-07-22",
@@ -2206,21 +2225,21 @@
       "streak": 0,
       "on_fire": false,
       "benched": true,
-      "return": -0.022779,
-      "alpha": -0.001868,
-      "benchmark": -0.020911,
-      "copycat_return": -0.022908,
-      "copycat_alpha": -0.001997,
+      "return": -0.016876,
+      "alpha": 0.004458,
+      "benchmark": -0.021334,
+      "copycat_return": -0.016992,
+      "copycat_alpha": 0.004343,
       "trades": 0,
-      "avg_hold_days": 538.7,
+      "avg_hold_days": 539.7,
       "avg_filing_lag": null,
       "late_filings": 0,
       "filings": 0,
       "badges": [
         {
-          "id": "market_beat_you",
-          "name": "The Market Beat You",
-          "blurb": "Negative alpha versus SPY over the same holding periods."
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
         },
         {
           "id": "index_hugger",
@@ -2231,7 +2250,7 @@
       "excluded_options": 0,
       "excluded_non_stock": 3,
       "excluded_unknown": 42,
-      "unmatched_sells": 4,
+      "unmatched_sells": 5,
       "uncopyable": 0
     },
     "90d": {
@@ -2246,69 +2265,9 @@
       "benchmark": -0.060067,
       "copycat_return": 0.164622,
       "copycat_alpha": 0.224689,
-      "trades": 0,
-      "avg_hold_days": 538.7,
-      "avg_filing_lag": null,
-      "late_filings": 0,
-      "filings": 0,
-      "badges": [
-        {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 3,
-      "excluded_unknown": 42,
-      "unmatched_sells": 4,
-      "uncopyable": 0
-    },
-    "6m": {
-      "rank": null,
-      "previous_rank": null,
-      "rank_change": null,
-      "streak": 0,
-      "on_fire": false,
-      "benched": true,
-      "return": 0.095854,
-      "alpha": 0.124547,
-      "benchmark": -0.028693,
-      "copycat_return": 0.093811,
-      "copycat_alpha": 0.122504,
-      "trades": 0,
-      "avg_hold_days": 538.7,
-      "avg_filing_lag": null,
-      "late_filings": 0,
-      "filings": 0,
-      "badges": [
-        {
-          "id": "beat_the_market",
-          "name": "Beat the Market",
-          "blurb": "Positive alpha versus SPY over the same holding periods."
-        }
-      ],
-      "excluded_options": 0,
-      "excluded_non_stock": 3,
-      "excluded_unknown": 42,
-      "unmatched_sells": 4,
-      "uncopyable": 0
-    },
-    "12m": {
-      "rank": null,
-      "previous_rank": null,
-      "rank_change": null,
-      "streak": 0,
-      "on_fire": false,
-      "benched": true,
-      "return": 0.078124,
-      "alpha": 0.021832,
-      "benchmark": 0.056292,
-      "copycat_return": 0.07777,
-      "copycat_alpha": 0.023225,
       "trades": 1,
-      "avg_hold_days": 538.7,
-      "avg_filing_lag": 7.0,
+      "avg_hold_days": 539.7,
+      "avg_filing_lag": 9.0,
       "late_filings": 0,
       "filings": 1,
       "badges": [
@@ -2326,26 +2285,26 @@
       "excluded_options": 0,
       "excluded_non_stock": 3,
       "excluded_unknown": 42,
-      "unmatched_sells": 4,
+      "unmatched_sells": 5,
       "uncopyable": 0
     },
-    "all": {
-      "rank": 17,
-      "previous_rank": 19,
-      "rank_change": 2,
-      "streak": 2,
+    "6m": {
+      "rank": null,
+      "previous_rank": null,
+      "rank_change": null,
+      "streak": 0,
       "on_fire": false,
-      "benched": false,
-      "return": 0.304814,
-      "alpha": 0.079207,
-      "benchmark": 0.225607,
-      "copycat_return": 0.25264,
-      "copycat_alpha": 0.027181,
-      "trades": 7,
-      "avg_hold_days": 538.7,
-      "avg_filing_lag": 15.0,
-      "late_filings": 1,
-      "filings": 36,
+      "benched": true,
+      "return": 0.095854,
+      "alpha": 0.124547,
+      "benchmark": -0.028693,
+      "copycat_return": 0.093811,
+      "copycat_alpha": 0.122504,
+      "trades": 1,
+      "avg_hold_days": 539.7,
+      "avg_filing_lag": 9.0,
+      "late_filings": 0,
+      "filings": 1,
       "badges": [
         {
           "id": "beat_the_market",
@@ -2353,15 +2312,85 @@
           "blurb": "Positive alpha versus SPY over the same holding periods."
         },
         {
-          "id": "tech_bro",
-          "name": "Tech Bro",
-          "blurb": "At least half the midpoint dollars sit in the technology list."
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
         }
       ],
       "excluded_options": 0,
       "excluded_non_stock": 3,
       "excluded_unknown": 42,
-      "unmatched_sells": 4,
+      "unmatched_sells": 5,
+      "uncopyable": 0
+    },
+    "12m": {
+      "rank": null,
+      "previous_rank": null,
+      "rank_change": null,
+      "streak": 0,
+      "on_fire": false,
+      "benched": true,
+      "return": 0.071364,
+      "alpha": 0.016721,
+      "benchmark": 0.054643,
+      "copycat_return": 0.071058,
+      "copycat_alpha": 0.018141,
+      "trades": 2,
+      "avg_hold_days": 539.7,
+      "avg_filing_lag": 8.0,
+      "late_filings": 0,
+      "filings": 2,
+      "badges": [
+        {
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
+        },
+        {
+          "id": "index_hugger",
+          "name": "Index Hugger",
+          "blurb": "Alpha landed within 2 percentage points of the S&P."
+        },
+        {
+          "id": "punctual_pro",
+          "name": "Punctual Pro",
+          "blurb": "Every filing in this window landed inside 45 days."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 3,
+      "excluded_unknown": 42,
+      "unmatched_sells": 5,
+      "uncopyable": 0
+    },
+    "all": {
+      "rank": 17,
+      "previous_rank": 17,
+      "rank_change": 0,
+      "streak": 0,
+      "on_fire": false,
+      "benched": false,
+      "return": 0.304814,
+      "alpha": 0.079207,
+      "benchmark": 0.225607,
+      "copycat_return": 0.25264,
+      "copycat_alpha": 0.027181,
+      "trades": 8,
+      "avg_hold_days": 539.7,
+      "avg_filing_lag": 14.8,
+      "late_filings": 1,
+      "filings": 37,
+      "badges": [
+        {
+          "id": "beat_the_market",
+          "name": "Beat the Market",
+          "blurb": "Positive alpha versus SPY over the same holding periods."
+        }
+      ],
+      "excluded_options": 0,
+      "excluded_non_stock": 3,
+      "excluded_unknown": 42,
+      "unmatched_sells": 5,
       "uncopyable": 0
     }
   }
